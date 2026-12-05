@@ -1,12 +1,51 @@
-# robots.txt para siteprofissional.pro
-# Permite indexação de conteúdo público e bloqueia ambientes de desenvolvimento/teste
+# robots.txt para https://siteprofissional.pro/
+# Permite indexação completa de conteúdo público para motores de busca e IAs (GEO)
+# Bloqueia apenas ambientes internos, testes e documentação do repositório
+# Referências GEO para IAs:
+#   https://siteprofissional.pro/llms.txt
+#   https://siteprofissional.pro/llms-full.txt
 
 User-agent: *
 Allow: /
-
-# Ambientes de teste e protótipos em desenvolvimento
 Disallow: /dev/
 Disallow: /rc-ciclo-anual/ambiente-teste/
+Disallow: /ambiente-teste/
+Disallow: /documentation/
+Disallow: /scripts/
+Disallow: /README.md
+
+# Motores de busca tradicionais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawlers de IA — Busca e citação em tempo real (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Crawlers de IA — Indexação ampla e treinamento
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 # Sitemap Oficial
 Sitemap: https://siteprofissional.pro/sitemap.xml

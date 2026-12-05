@@ -1,59 +1,58 @@
-# 🌐 Site Profissional • Presença Digital & SEO Local
+# 🌐 Site Profissional • Criação de Sites, Pentest Web, SEO & GEO
 
 [![Google Antigravity](https://img.shields.io/badge/Powered%20By-Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://siteprofissional.pro)
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20On-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://siteprofissional.pro)
-[![HTML5](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://siteprofissional.pro)
+[![HTML5 CSS3 JS](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://siteprofissional.pro)
 [![SEO & GEO](https://img.shields.io/badge/Search-SEO%20%26%20GEO%20Ready-16A34A?style=for-the-badge&logo=google-search-console&logoColor=white)](https://siteprofissional.pro)
+[![OWASP Top 10](https://img.shields.io/badge/Security-Pentest%20OWASP%20Top%2010-0F172A?style=for-the-badge&logo=owasp&logoColor=white)](https://siteprofissional.pro/pentest/)
 
 ---
 
 ## 🇧🇷 Português (Brasil)
 
 ### 📖 Sobre o Projeto
-O **Site Profissional** (`siteprofissional.pro`) é uma plataforma web estática de alta velocidade hospedada via **GitHub Pages**, focada no desenvolvimento de sites institucionais, landing pages e soluções web de alto rendimento para empresas, empreendedores e profissionais liberais.
+O **Site Profissional** (`https://siteprofissional.pro`) é uma plataforma web **100% estática** (HTML5, CSS3 e JavaScript puros) hospedada via **GitHub Pages**, dedicada a duas frentes comerciais complementares executadas diretamente pelo programador **Victor**:
 
-Este repositório conta agora com uma estratégia técnica completa de **SEO Local** e **GEO (Generative Engine Optimization)** voltada para a cidade de **Ourinhos/SP**, incluindo dados estruturados (Schema.org), Open Graph, sitemap dinâmico e proteção de ambientes de desenvolvimento.
+1. **Criação de Sites Profissionais (Foco Principal):** Sites institucionais e landing pages em código puro, carregamento ultrarrápido, Mobile First, SEO técnico/local e GEO para gerar contatos no WhatsApp.
+2. **Pentest & Auditoria de Segurança Web:** Testes de invasão éticos e autorizados baseados em **OWASP Top 10** para sites, WordPress, lojas virtuais e sistemas web, com relatório executivo + técnico, orientação de correção e reteste.
+
+### 🗺️ Arquitetura de URLs
+- **Homepage (80/20 Sites + Pentest):** `https://siteprofissional.pro/`
+- **Página Pilar — Criação de Sites:** `https://siteprofissional.pro/criacao-de-sites/`
+- **Página Pilar — Pentest Web:** `https://siteprofissional.pro/pentest/`
+- **Hub Nacional — Atendimento em Todo o Brasil:** `https://siteprofissional.pro/programador/`
+- **58 Páginas Locais de Criação de Sites:** `/programador/<cidade>/` (polo sede Ourinhos/SP + interior/regiões metropolitanas + 27 capitais)
+- **20 Polos Empresariais de Pentest Web:** `/pentest/<cidade>/`
+- **GEO para IAs:** `/llms.txt` e `/llms-full.txt`
+- **SEO Técnico:** `/robots.txt`, `/sitemap.xml` e `/404.html`
 
 ### 🚀 Destaque Tecnológico: Google Antigravity
-Todo o ciclo de engenharia, planejamento, auditoria semântica, validação e governança de código deste projeto foi acelerado e potencializado pelo ecossistema **Google Antigravity**, aplicando padrões rigorosos de desenvolvimento responsável e alta performance.
+Todo o planejamento estrutural, geração padronizada de páginas estáticas, otimização de SEO/GEO, auditoria automatizada de HTML/Schema.org/links e governança de deploy foi conduzido com o **Google Antigravity**.
 
-#### 🤖 Agentes de IA e Especialistas Envolvidos:
-- **`orchestrator`**: Coordenação executiva e alinhamento do ciclo de desenvolvimento.
-- **`project-planner`**: Decomposição técnica e plano de execução em fases.
-- **`seo-specialist`**: Arquitetura de metadados, JSON-LD Schema.org, sitemap canônico e SEO local para Ourinhos/SP.
-- **`frontend-specialist`**: Construção da landing page `/programador/` e da página `404.html` com design responsivo Mobile First.
-- **`test-engineer`**: Varredura de segurança, auditoria de headings, integridade de rotas e links.
-- **`devops-engineer`**: Gestão do índice Git, untracking de arquivos obsoletos e sincronização com GitHub Pages.
+#### 🤖 Agentes & Skills Utilizados
+- **Agente Antigravity** (planejamento `/grill-me`, execução autônoma `/goal`, engenharia estática e auditoria)
+- **Skills:** `seo-geo-master`, `ai-memory-retrieval`
 
-#### 📚 Skill Packs Utilizados:
-- `@seo-fundamentals` & `@geo-fundamentals`
-- `@frontend-design` & `@web-design-guidelines`
-- `@vulnerability-scanner` & `@lint-and-validate`
-- `@plan-writing` & `@clean-code`
-
-### 🗺️ Estrutura de URLs Principais
-- **Homepage:** `https://siteprofissional.pro/`
-- **Landing Page Ourinhos:** `https://siteprofissional.pro/programador/`
-- **Página de Erro 404:** `https://siteprofissional.pro/404.html`
-- **Robots:** `https://siteprofissional.pro/robots.txt`
-- **Sitemap Oficial:** `https://siteprofissional.pro/sitemap.xml`
+### 🛠️ Manutenção das Páginas Locais
+Para regenerar ou adicionar novas cidades no futuro, edite o catálogo em `scripts/build_city_pages.py` e execute:
+```bash
+python3 scripts/build_city_pages.py
+python3 scripts/audit_seo_geo.py
+```
 
 ---
 
 ## 🇺🇸 English
 
 ### 📖 About the Project
-**Site Profissional** (`siteprofissional.pro`) is an ultra-fast static website deployed on **GitHub Pages**, dedicated to developing high-converting institutional websites and landing pages for businesses, entrepreneurs, and professionals.
+**Site Profissional** (`https://siteprofissional.pro`) is a **100% static** pure HTML5/CSS3/JS website hosted on **GitHub Pages**, focused on two core services led by **Victor**:
 
-This repository features advanced **Local SEO** and **GEO (Generative Engine Optimization)** architecture for **Ourinhos, São Paulo (Brazil)**, including Schema.org structured data, Open Graph protocols, XML sitemap, and development environment exclusion.
+1. **High-Performance Website Development:** Pure-code institutional websites and landing pages built for speed, security, SEO, and GEO (Generative Engine Optimization).
+2. **Web Application Pentesting (OWASP Top 10):** Authorized ethical security assessments for websites, WordPress, e-commerce, and web apps with executive/technical reports, remediation guidance, and retesting.
 
-### 🚀 Technology Highlight: Google Antigravity
-The engineering, semantic audits, accessibility reviews, and deployment procedures for this release were orchestrated and powered by **Google Antigravity**, adhering to state-of-the-art web performance and responsible AI development standards.
-
-#### 🤖 AI Agents & Skill Packs:
-- **`orchestrator`**, **`project-planner`**, **`seo-specialist`**, **`frontend-specialist`**, **`test-engineer`**, **`devops-engineer`**
-- Skills: `@seo-fundamentals`, `@geo-fundamentals`, `@frontend-design`, `@vulnerability-scanner`, `@clean-code`.
+### 🚀 Powered by Google Antigravity
+Architecture planning, multi-city static page generation (58 website development pages + 20 pentest hubs), GEO (`llms.txt` / `llms-full.txt`), Schema.org JSON-LD validation, and release verification were orchestrated with **Google Antigravity** using the `seo-geo-master` skill.
 
 ---
 
-© 2026 Site Profissional • Desenvolvido por [siteprofissional.pro](https://siteprofissional.pro)
+© 2026 Site Profissional • SITE DESENVOLVIDO POR [SITEPROFISSIONAL.PRO](https://siteprofissional.pro)

@@ -714,3 +714,24 @@ Velocidade em Redes Móveis
 Código leve desenvolvido em HTML e CSS limpos, sem ferramentas sobrecarregadas. Abre em menos de 1 segundo mesmo na internet 4G do celular.
 falar sobre html css e js, código puro com técnicas de engenharia de software e cibersegurança para carregar rápido e ser seguro sem plugins vulneráveis
 ```
+
+
+---
+
+## Sessão: 2026-12-05
+
+### Prompt 1
+```text
+/goal /grill-me bora melhorar meu site profissional, deixar a estrutura mais completa
+estava pensando em deixar a pagina principal falando sobre a empresa fazer site e pentest, criar subpasta tbm falando sobre site e sobre pentest
+e melhorar as pastas e subpastas para o seo e geo pegar mais cidades
+o objetivo principal é conseguir mais clientes tanto para criar site quanto para testar a seguranca de quem em site, porem o caixa raido vem da venda de site, mas eu posso pegar os 2 sim, o foco em site por enquanto, a pagina principal ja mostra como eu gosto da estrutura de cores e tal
+```
+
+### Alinhamento /grill-me (Decisões Confirmadas pelo Usuário)
+- **Estrutura de URLs:** Home (`/`) apresentando a empresa (foco 80/20 em Sites + entrada para Pentest) + `/criacao-de-sites/` + `/pentest/` + manter `/programador/<cidade>/` sem quebrar URLs atuais + adicionar `/pentest/<cidade>/` nas principais praças.
+- **Menu Superior:** Sem menu de "Cidades" no header (para não passar impressão de limitação geográfica, já que o atendimento é nacional); apenas links comerciais limpos (`Início`, `Criação de Sites`, `Pentest`, `Sobre` e `WhatsApp`), mantendo os links de cidades no rodapé ("Atendimento em Todo o Brasil").
+- **Escopo e Precificação de Pentest:** Pentest Web & Sites (sites institucionais, WordPress, landing pages, lojas e sistemas web) baseado em OWASP Top 10, com relatório executivo + técnico, orientação de correção e reteste; investimento "Sob Consulta" (orçamento gratuito conforme escopo), mediante autorização formal.
+- **Expansão de Cidades:** ~58 cidades em `/programador/<cidade>/` (32 atuais + polos regionais próximos de Ourinhos + maiores polos econômicos do interior/regiões metropolitanas) + 20 principais polos empresariais em `/pentest/<cidade>/`.
+- **GEO e Crawlers de IA:** Liberar busca em tempo real + treinamento no `robots.txt` + criar `llms.txt` e `llms-full.txt` na raiz + corrigir GA4 (`G-0HMR2DE2SL`) + mover `local-seo-ourinhos-landing-page.md` para `/documentation/`.
+- **Arquitetura e Deploy:** Manter 100% estático (HTML, CSS e JS puros para GitHub Pages), validar tudo localmente e publicar via `commit + push`.

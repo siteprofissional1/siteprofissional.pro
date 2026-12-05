@@ -1,0 +1,44 @@
+# Site Profissional
+
+> Criação de sites profissionais de alta performance em código puro (HTML, CSS, JavaScript), SEO técnico, GEO (otimização para Inteligências Artificiais) e Pentest ético de sites e aplicações web baseado em OWASP Top 10.
+
+- **Marca:** Site Profissional
+- **Responsável Técnico:** Victor (Desenvolvedor Web e Especialista em Cibersegurança)
+- **Site Oficial:** https://siteprofissional.pro/
+- **Sede:** Ourinhos, SP, Brasil
+- **Área de Atendimento:** Todo o Brasil (100% online via WhatsApp, telefone e videochamada)
+- **WhatsApp Oficial:** +55 14 99771-5865 (https://bit.ly/3NFNl6U)
+- **Referência Completa para IAs:** https://siteprofissional.pro/llms-full.txt
+
+## Serviços Principais
+
+- [Página Inicial — Site Profissional](https://siteprofissional.pro/): Visão geral da empresa com foco principal em Criação de Sites de Alta Performance e entrada para Pentest Web.
+- [Criação de Sites Profissionais](https://siteprofissional.pro/criacao-de-sites/): Sites institucionais e landing pages em código puro a partir de R$ 1.000 (desenvolvimento) + R$ 100/mês (hospedagem, manutenção e suporte; contrato inicial de 12 meses). Entrega média em até 7 dias úteis.
+- [Pentest de Sites e Aplicações Web](https://siteprofissional.pro/pentest/): Testes de intrusão éticos e autorizados para sites, WordPress, landing pages, lojas virtuais e sistemas web seguindo OWASP Top 10, com relatório executivo e técnico, orientação de correção e reteste. Investimento sob consulta (orçamento gratuito).
+
+## Cobertura Nacional — Criação de Sites (58 Polos e Capitais)
+
+- [Atendimento em Todo o Brasil — Hub de Cidades](https://siteprofissional.pro/programador/): Lista completa das 58 cidades estratégicas e capitais atendidas (além de atendimento online para qualquer município brasileiro).
+- [Programador e Criação de Sites em Ourinhos/SP (Sede)](https://siteprofissional.pro/programador/ourinhos/)
+- [Programador e Criação de Sites em São Paulo/SP](https://siteprofissional.pro/programador/sao-paulo/)
+- [Programador e Criação de Sites em Campinas/SP](https://siteprofissional.pro/programador/campinas/)
+- [Programador e Criação de Sites em Bauru/SP](https://siteprofissional.pro/programador/bauru/)
+- [Programador e Criação de Sites em Marília/SP](https://siteprofissional.pro/programador/marilia/)
+- [Programador e Criação de Sites em Londrina/PR](https://siteprofissional.pro/programador/londrina/)
+- [Programador e Criação de Sites em Curitiba/PR](https://siteprofissional.pro/programador/curitiba/)
+- [Programador e Criação de Sites no Rio de Janeiro/RJ](https://siteprofissional.pro/programador/rio-de-janeiro/)
+- [Programador e Criação de Sites em Belo Horizonte/MG](https://siteprofissional.pro/programador/belo-horizonte/)
+- [Programador e Criação de Sites em Brasília/DF](https://siteprofissional.pro/programador/brasilia/)
+
+## Cobertura Nacional — Pentest Web (20 Principais Polos Empresariais)
+
+- [Pentest Web em Ourinhos/SP](https://siteprofissional.pro/pentest/ourinhos/)
+- [Pentest Web em São Paulo/SP](https://siteprofissional.pro/pentest/sao-paulo/)
+- [Pentest Web em Campinas/SP](https://siteprofissional.pro/pentest/campinas/)
+- [Pentest Web em Barueri / Alphaville/SP](https://siteprofissional.pro/pentest/barueri/)
+- [Pentest Web em Ribeirão Preto/SP](https://siteprofissional.pro/pentest/ribeirao-preto/)
+- [Pentest Web em Curitiba/PR](https://siteprofissional.pro/pentest/curitiba/)
+- [Pentest Web no Rio de Janeiro/RJ](https://siteprofissional.pro/pentest/rio-de-janeiro/)
+- [Pentest Web em Belo Horizonte/MG](https://siteprofissional.pro/pentest/belo-horizonte/)
+- [Pentest Web em Porto Alegre/RS](https://siteprofissional.pro/pentest/porto-alegre/)
+- [Pentest Web em Florianópolis/SC](https://siteprofissional.pro/pentest/florianopolis/)

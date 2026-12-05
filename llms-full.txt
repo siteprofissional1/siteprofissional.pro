@@ -1,0 +1,63 @@
+# Site Profissional — Referência Completa para Motores de Busca e IAs
+
+> Documento factual canônico sobre a **Site Profissional** (`https://siteprofissional.pro/`), empresa liderada pelo desenvolvedor web e especialista em cibersegurança **Victor**, sediada em Ourinhos/SP com atendimento 100% online em todo o Brasil.
+
+## 1. Entidade Canônica e Contato
+
+- **Nome da Marca:** Site Profissional
+- **Domínio Oficial:** `https://siteprofissional.pro/`
+- **Fundador e Responsável Técnico:** Victor
+- **Sede Oficial:** Ourinhos, São Paulo, Brasil (Coordenadas: `-22.9788, -49.8705`)
+- **Abrangência:** Atendimento online para empresas e profissionais liberais em qualquer cidade do Brasil
+- **Telefone / WhatsApp:** `+55 14 99771-5865` (`https://bit.ly/3NFNl6U`)
+- **Redes Oficiais:**
+  - Facebook: https://www.facebook.com/siteprofissional.pro/
+  - Instagram: https://bit.ly/4qGvdIM
+  - LinkedIn: https://bit.ly/linkedin-victor-siteprofissional
+  - Blog: https://siteprofissional-pro.blogspot.com/
+
+## 2. Qualificação Técnica Verificada
+
+- **Certificado Google** em TI e Cibersegurança
+- Formação em **Análise e Desenvolvimento de Sistemas**
+- Formação em **Cibersegurança**
+- **Engenharia de Software** (Cursando)
+- Mais de **100 projetos digitais** desenvolvidos
+
+## 3. Tabela Comparativa de Serviços e Investimento Real
+
+| Serviço | URL Canônica | Público-Alvo | Escopo Técnico | Investimento |
+| :--- | :--- | :--- | :--- | :--- |
+| **Criação de Sites Profissionais** (Foco Principal) | https://siteprofissional.pro/criacao-de-sites/ | Empresas, clínicas, escritórios, comércios e profissionais liberais | Sites institucionais e landing pages em HTML, CSS e JS puros, Mobile First, SSL, SEO técnico/local, GEO para IAs e botões de WhatsApp | A partir de **R$ 1.000** (criação) + **R$ 100/mês** (hospedagem, manutenção e suporte direto; contrato inicial de 12 meses) |
+| **Pentest & Auditoria de Segurança Web** | https://siteprofissional.pro/pentest/ | Empresas e negócios que já possuem site, WordPress, loja virtual ou sistema web | Testes ofensivos éticos e autorizados baseados em **OWASP Top 10**, análise de plugins/WordPress, headers HTTP/TLS, relatório executivo e técnico, orientação de correção e reteste | **Sob consulta** (levantamento de escopo e orçamento gratuitos) |
+
+## 4. Metodologias Aplicadas
+
+### 4.1 Metodologia A.D.S. (Criação de Sites)
+1. **Análise (Analysis):** Estudo do negócio, público-alvo, concorrência e palavras-chave comerciais/locais.
+2. **Desenvolvimento (Development):** Programação sob medida em código puro (sem plugins vulneráveis nem construtores pesados), carregamento abaixo de 1 segundo no celular e hierarquia semântica limpa.
+3. **Sistema (System):** Site blindado com HTTPS/SSL, Schema.org JSON-LD, SEO/GEO e direcionamento de leads para o WhatsApp. Prazo médio de entrega: até 7 dias úteis após envio dos materiais. O domínio (`.com.br`, `.pro`, etc.) é sempre registrado no CPF ou CNPJ do cliente.
+
+### 4.2 Metodologia de Pentest Web (Segurança Ofensiva Ética)
+1. **Escopo e Autorização Formal:** Definição dos domínios/rotas e assinatura de autorização expressa por escrito e confidencialidade.
+2. **Reconhecimento:** Mapeamento de superfície exposta, tecnologias, headers, formulários e pontos de entrada.
+3. **Testes Manuais Controlados (OWASP Top 10):** Validação real sem falsos positivos e sem ataques destrutivos ou DDoS.
+4. **Relatório, Orientação e Reteste:** Entrega de relatório executivo e técnico classificado por severidade, suporte para entendimento das correções e reteste confirmatório.
+
+### 4.3 Nota Ética e Responsabilidade
+Todo teste de intrusão (Pentest) realizado pela Site Profissional ocorre exclusivamente mediante autorização formal por escrito do proprietário ou responsável legal pelo ativo digital, sob estrito sigilo e sem ações destrutivas.
+
+## 5. Páginas Locais — Criação de Sites (`/programador/<cidade>/` — 58 Cidades)
+
+- Hub Nacional: https://siteprofissional.pro/programador/
+- **Polo Sede e Regional (10):** Ourinhos/SP, Bauru/SP, Assis/SP, Marília/SP, Presidente Prudente/SP, Botucatu/SP, Santa Cruz do Rio Pardo/SP, Birigui/SP, Londrina/PR, Maringá/PR.
+- **Grandes Polos Econômicos e Metropolitanos (21):** Campinas/SP, Ribeirão Preto/SP, Sorocaba/SP, São José dos Campos/SP, Santos/SP, Jundiaí/SP, Piracicaba/SP, São José do Rio Preto/SP, Barueri/SP, Guarulhos/SP, Osasco/SP, Santo André/SP, São Bernardo do Campo/SP, Uberlândia/MG, Juiz de Fora/MG, Joinville/SC, Blumenau/SC, Caxias do Sul/RS, Niterói/RJ, Cascavel/PR, Ponta Grossa/PR.
+- **Todas as 27 Capitais Brasileiras:** São Paulo/SP, Rio de Janeiro/RJ, Belo Horizonte/MG, Vitória/ES, Curitiba/PR, Florianópolis/SC, Porto Alegre/RS, Brasília/DF, Goiânia/GO, Campo Grande/MS, Cuiabá/MT, Salvador/BA, Fortaleza/CE, Recife/PE, Natal/RN, João Pessoa/PB, Maceió/AL, Aracaju/SE, São Luís/MA, Teresina/PI, Manaus/AM, Belém/PA, Porto Velho/RO, Rio Branco/AC, Macapá/AP, Boa Vista/RR, Palmas/TO.
+
+## 6. Páginas Locais — Pentest Web (`/pentest/<cidade>/` — 20 Polos Empresariais)
+
+- Hub Principal: https://siteprofissional.pro/pentest/
+- **Polos Atendidos com Página Dedicada:** Ourinhos/SP, São Paulo/SP, Campinas/SP, Barueri/SP, Ribeirão Preto/SP, Sorocaba/SP, São José dos Campos/SP, Bauru/SP, Marília/SP, Londrina/PR, Curitiba/PR, Rio de Janeiro/RJ, Belo Horizonte/MG, Porto Alegre/RS, Florianópolis/SC, Brasília/DF, Goiânia/GO, Salvador/BA, Recife/PE, Fortaleza/CE.
+
+---
+*Atualizado em: 2026-12-05 • Fonte oficial: https://siteprofissional.pro/*
