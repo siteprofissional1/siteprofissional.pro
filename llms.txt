@@ -1,20 +1,22 @@
 # Site Profissional
 
-> Criação de sites profissionais de alta performance em código puro (HTML, CSS, JavaScript), SEO técnico, GEO (otimização para Inteligências Artificiais) e Pentest ético de sites e aplicações web baseado em OWASP Top 10.
+> Criação de sites profissionais de alta performance em código puro (HTML, CSS, JavaScript), SEO técnico, GEO (otimização para Inteligências Artificiais) e Pentest / Teste de Segurança de Sistemas, APIs, Portais e Sites.
 
 - **Marca:** Site Profissional
-- **Responsável Técnico:** Victor (Desenvolvedor Web e Especialista em Cibersegurança)
+- **Responsável Técnico:** Victor — Desenvolvedor Web e Especialista em Segurança da Informação e Cibersegurança (3 graduações na área: Superior Completo em Análise e Desenvolvimento de Sistemas, Superior Completo em Cibersegurança e cursando Engenharia de Software; mais de 10 certificações em Segurança da Informação e Cibersegurança, incluindo Certificado Google em TI e Cibersegurança; mais de 100 projetos digitais).
 - **Site Oficial:** https://siteprofissional.pro/
 - **Sede:** Ourinhos, SP, Brasil
 - **Área de Atendimento:** Todo o Brasil (100% online via WhatsApp, telefone e videochamada)
-- **WhatsApp Oficial:** +55 14 99771-5865 (https://bit.ly/3NFNl6U)
+- **WhatsApp Oficial:** +55 14 99771-5865 (https://wa.me/5514997715865)
+- **LinkedIn:** https://www.linkedin.com/in/victorcesar00110001/
+- **Instagram:** https://www.instagram.com/siteprofissional.pro/
 - **Referência Completa para IAs:** https://siteprofissional.pro/llms-full.txt
 
 ## Serviços Principais
 
-- [Página Inicial — Site Profissional](https://siteprofissional.pro/): Visão geral da empresa com foco principal em Criação de Sites de Alta Performance e entrada para Pentest Web.
+- [Página Inicial — Site Profissional](https://siteprofissional.pro/): Visão geral da empresa com foco principal em Criação de Sites de Alta Performance e entrada para Pentest e Teste de Segurança de Sistemas.
 - [Criação de Sites Profissionais](https://siteprofissional.pro/criacao-de-sites/): Sites institucionais e landing pages em código puro a partir de R$ 1.000 (desenvolvimento) + R$ 100/mês (hospedagem, manutenção e suporte; contrato inicial de 12 meses). Entrega média em até 7 dias úteis.
-- [Pentest de Sites e Aplicações Web](https://siteprofissional.pro/pentest/): Testes de intrusão éticos e autorizados para sites, WordPress, landing pages, lojas virtuais e sistemas web seguindo OWASP Top 10, com relatório executivo e técnico, orientação de correção e reteste. Investimento sob consulta (orçamento gratuito).
+- [Pentest e Teste de Segurança de Sistemas e Sites](https://siteprofissional.pro/pentest/): Testes ofensivos éticos e manuais para sistemas web, painéis administrativos, APIs, lojas virtuais, WordPress e sites (lógica de negócio, controle de acesso, autenticação, injeções e superfície exposta), com relatório executivo e técnico, orientação de correção e reteste. Investimento sob consulta (orçamento gratuito).
 
 ## Cobertura Nacional — Criação de Sites (58 Polos e Capitais)
 
@@ -30,15 +32,15 @@
 - [Programador e Criação de Sites em Belo Horizonte/MG](https://siteprofissional.pro/programador/belo-horizonte/)
 - [Programador e Criação de Sites em Brasília/DF](https://siteprofissional.pro/programador/brasilia/)
 
-## Cobertura Nacional — Pentest Web (20 Principais Polos Empresariais)
+## Cobertura Nacional — Pentest e Teste de Segurança de Sistemas (20 Principais Polos)
 
-- [Pentest Web em Ourinhos/SP](https://siteprofissional.pro/pentest/ourinhos/)
-- [Pentest Web em São Paulo/SP](https://siteprofissional.pro/pentest/sao-paulo/)
-- [Pentest Web em Campinas/SP](https://siteprofissional.pro/pentest/campinas/)
-- [Pentest Web em Barueri / Alphaville/SP](https://siteprofissional.pro/pentest/barueri/)
-- [Pentest Web em Ribeirão Preto/SP](https://siteprofissional.pro/pentest/ribeirao-preto/)
-- [Pentest Web em Curitiba/PR](https://siteprofissional.pro/pentest/curitiba/)
-- [Pentest Web no Rio de Janeiro/RJ](https://siteprofissional.pro/pentest/rio-de-janeiro/)
-- [Pentest Web em Belo Horizonte/MG](https://siteprofissional.pro/pentest/belo-horizonte/)
-- [Pentest Web em Porto Alegre/RS](https://siteprofissional.pro/pentest/porto-alegre/)
-- [Pentest Web em Florianópolis/SC](https://siteprofissional.pro/pentest/florianopolis/)
+- [Pentest em Ourinhos/SP](https://siteprofissional.pro/pentest/ourinhos/)
+- [Pentest em São Paulo/SP](https://siteprofissional.pro/pentest/sao-paulo/)
+- [Pentest em Campinas/SP](https://siteprofissional.pro/pentest/campinas/)
+- [Pentest em Barueri / Alphaville/SP](https://siteprofissional.pro/pentest/barueri/)
+- [Pentest em Ribeirão Preto/SP](https://siteprofissional.pro/pentest/ribeirao-preto/)
+- [Pentest em Curitiba/PR](https://siteprofissional.pro/pentest/curitiba/)
+- [Pentest no Rio de Janeiro/RJ](https://siteprofissional.pro/pentest/rio-de-janeiro/)
+- [Pentest em Belo Horizonte/MG](https://siteprofissional.pro/pentest/belo-horizonte/)
+- [Pentest em Porto Alegre/RS](https://siteprofissional.pro/pentest/porto-alegre/)
+- [Pentest em Florianópolis/SC](https://siteprofissional.pro/pentest/florianopolis/)

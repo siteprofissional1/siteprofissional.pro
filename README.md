@@ -4,7 +4,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20On-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://siteprofissional.pro)
 [![HTML5 CSS3 JS](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://siteprofissional.pro)
 [![SEO & GEO](https://img.shields.io/badge/Search-SEO%20%26%20GEO%20Ready-16A34A?style=for-the-badge&logo=google-search-console&logoColor=white)](https://siteprofissional.pro)
-[![OWASP Top 10](https://img.shields.io/badge/Security-Pentest%20OWASP%20Top%2010-0F172A?style=for-the-badge&logo=owasp&logoColor=white)](https://siteprofissional.pro/pentest/)
+[![Security Pentest](https://img.shields.io/badge/Security-Pentest%20de%20Sistemas-0F172A?style=for-the-badge&logo=shield&logoColor=white)](https://siteprofissional.pro/pentest/)
 
 ---
 

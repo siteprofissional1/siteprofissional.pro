@@ -79,8 +79,14 @@
       "@type": "Person",
       "@id": "https://siteprofissional.pro/#victor",
       "name": "Victor",
-      "jobTitle": "Desenvolvedor Web e Especialista em Cibersegurança",
-      "image": "https://siteprofissional.pro/assets/images/foto-victor-siteprofissional.png"
+      "jobTitle": "Desenvolvedor Web e Especialista em Segurança da Informação e Cibersegurança",
+      "image": "https://siteprofissional.pro/assets/images/foto-victor-siteprofissional.png",
+      "sameAs": [
+        "https://www.facebook.com/siteprofissional.pro/",
+        "https://www.instagram.com/siteprofissional.pro/",
+        "https://www.linkedin.com/in/victorcesar00110001/",
+        "https://siteprofissional-pro.blogspot.com/"
+      ]
     },
     {
       "@type": "ProfessionalService",
@@ -187,10 +193,10 @@
         },
         {
           "@type": "Question",
-          "name": "Vocês também fazem Pentest em sites que já existem em Goiânia?",
+          "name": "Vocês também fazem Pentest e teste de segurança em sistemas e sites em Goiânia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Para empresas em Goiânia/GO que já possuem site, WordPress, loja ou sistema web, oferecemos Pentest ético baseado no OWASP Top 10 com relatório executivo e técnico, plano de correção e reteste."
+            "text": "Sim. Para empresas em Goiânia/GO que já possuem sistema web, API, site, WordPress ou loja virtual, realizamos Pentest ético completo (lógica de negócio, controle de acesso, autenticação, injeções e superfície exposta) com relatório executivo e técnico, orientação de correção e reteste."
           }
         }
       ]
@@ -270,6 +276,19 @@
         .hero-badge-dark { background: #0F172A; color: #93C5FD; border-color: #1E3A8A; }
         .hero-actions { display: flex; flex-direction: column; gap: 14px; justify-content: center; align-items: center; }
         @media(min-width: 768px) { .hero-actions { flex-direction: row; } }
+        .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 36px; }
+        .trust-item { background: #FFFFFF; border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 18px; text-align: center; box-shadow: var(--shadow-sm); }
+        .trust-item strong { display: block; font-size: 1.45rem; color: var(--primary); line-height: 1.15; margin-bottom: 4px; }
+        .trust-item span { font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; }
+        .cred-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+        .cred-stat { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px 10px; text-align: center; }
+        .cred-stat strong { display: block; font-size: 1.38rem; color: var(--primary); line-height: 1.1; margin-bottom: 4px; }
+        .cred-stat span { font-size: 0.78rem; color: var(--text-secondary); font-weight: 600; display: block; }
+        .ethics-box { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 14px; padding: 26px 30px; margin-top: 26px; }
+        .social-links { display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; }
+        .social-btn { width: 40px; height: 40px; background: #F1F5F9; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); transition: all 0.2s; }
+        .social-btn:hover { background: var(--primary); color: #FFFFFF; transform: translateY(-2px); }
+        .social-btn svg { width: 19px; height: 19px; fill: currentColor; }
         .grid-2 { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
         @media(min-width: 900px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
         .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 26px; }
@@ -473,15 +492,20 @@
                     </div>
                     <div>
                         <h2 class="mb-3">Quem desenvolve seu site em Goiânia</h2>
-                        <p class="mb-2">Sou <strong>Victor</strong>, programador web com sede em Ourinhos/SP e atendimento online em todo o Brasil, incluindo empresas e profissionais em Goiânia/GO. Já desenvolvi mais de 100 projetos digitais com foco em velocidade, segurança e geração de vendas.</p>
-                        <p class="mb-4">Seu projeto é escrito pessoalmente em código puro — nunca terceirizado para templates prontos e pesados.</p>
+                        <p class="mb-2">Sou <strong>Victor</strong>, desenvolvedor web e especialista em Segurança da Informação com <strong>3 graduações na área de tecnologia</strong> e <strong>mais de 10 certificações em Segurança da Informação e Cibersegurança</strong>. Atendo empresas e profissionais em Goiânia/GO e em todo o Brasil, com mais de 100 projetos digitais entregues.</p>
+                        <p class="mb-3">Seu projeto é escrito pessoalmente em código puro — nunca terceirizado para templates prontos e pesados.</p>
+                        <div class="cred-stats">
+                            <div class="cred-stat"><strong>3</strong><span>Graduações na Área</span></div>
+                            <div class="cred-stat"><strong>+10</strong><span>Certificações em Segurança</span></div>
+                            <div class="cred-stat"><strong>+100</strong><span>Projetos Digitais</span></div>
+                        </div>
                         <div style="background: #F8FAFC; padding: 22px; border-radius: 12px; border: 1px solid var(--border-color);">
-                            <h3 style="margin-bottom: 14px; color: var(--primary); font-size: 1.05rem;">Formação Técnica:</h3>
+                            <h3 style="margin-bottom: 14px; color: var(--primary); font-size: 1.05rem;">Formação Acadêmica e Certificações:</h3>
                             <ul class="check-list">
-                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Certificado Google</strong> em TI e Cibersegurança</span></li>
-                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Análise e Desenvolvimento de Sistemas</strong></span></li>
-                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Cibersegurança</strong></span></li>
-                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Engenharia de Software</strong> (Cursando)</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Análise e Desenvolvimento de Sistemas</strong> — Superior Completo</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Cibersegurança</strong> — Superior Completo</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Engenharia de Software</strong> — Cursando (3ª graduação na área)</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Mais de 10 certificações</strong> em Segurança da Informação e Cibersegurança (incluindo Certificado Google)</span></li>
                             </ul>
                         </div>
                     </div>
@@ -523,8 +547,8 @@
 
                     <div class="cross-box">
                         <div>
-                            <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px;">🛡️ Já tem site ou sistema web em Goiânia?</strong>
-                            <p style="font-size: 0.92rem; margin: 0;">Descubra falhas de segurança antes de invasores com nosso serviço de <strong>Pentest Web (OWASP Top 10)</strong>.</p>
+                            <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px;">🛡️ Já tem sistema web, API ou site em Goiânia?</strong>
+                            <p style="font-size: 0.92rem; margin: 0;">Descubra brechas técnicas e de lógica de negócio antes de invasores com nosso <strong>Pentest e Teste de Segurança de Sistemas</strong>.</p>
                         </div>
                         <a href="/pentest/goiania/" class="btn btn-primary" style="padding: 12px 20px; white-space: nowrap;">Ver Pentest em Goiânia</a>
                     </div>
@@ -587,11 +611,11 @@
                     </div>
                     <div class="faq-item">
                         <button type="button" class="faq-question" onclick="toggleFAQ(this)">
-                            <span>Vocês também fazem Pentest em sites que já existem em Goiânia?</span>
+                            <span>Vocês também fazem Pentest e teste de segurança em sistemas e sites em Goiânia?</span>
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            <p>Sim. Para empresas em Goiânia/GO que já possuem site, WordPress, loja ou sistema web, oferecemos Pentest ético baseado no OWASP Top 10 com relatório executivo e técnico, plano de correção e reteste.</p>
+                            <p>Sim. Para empresas em Goiânia/GO que já possuem sistema web, API, site, WordPress ou loja virtual, realizamos Pentest ético completo (lógica de negócio, controle de acesso, autenticação, injeções e superfície exposta) com relatório executivo e técnico, orientação de correção e reteste.</p>
                         </div>
                     </div>
                 </div>
@@ -629,11 +653,25 @@
 
     <footer>
         <div class="container">
+            <div class="social-links">
+                <a href="https://www.facebook.com/siteprofissional.pro/" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/siteprofissional.pro/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/victorcesar00110001/" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </a>
+                <a href="https://siteprofissional-pro.blogspot.com/" class="social-btn" aria-label="Blog" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24"><path d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-2 12H7v-2h10v2m0-4H7V9h10v2m0-4H7V5h10v2z"/></svg>
+                </a>
+            </div>
             <div style="font-weight: 800; font-size: 1.4rem; margin-bottom: 12px;">
                 <a href="/" style="text-decoration: none; color: var(--text-primary);">Site<span style="color: var(--primary);">Profissional</span></a>
             </div>
             <p style="font-size: 0.9rem; max-width: 540px; margin: 0 auto 20px;">
-                Criação de sites profissionais, SEO, GEO e Pentest Web para empresas em Goiânia/GO e em todo o Brasil.
+                Criação de sites profissionais, SEO, GEO e teste de segurança de sistemas para empresas em Goiânia/GO e em todo o Brasil.
             </p>
             <nav class="footer-nav" aria-label="Links do rodapé">
                 <a href="/">Página Inicial</a>

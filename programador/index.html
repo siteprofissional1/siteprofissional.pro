@@ -499,6 +499,19 @@
         .hero-badge-dark { background: #0F172A; color: #93C5FD; border-color: #1E3A8A; }
         .hero-actions { display: flex; flex-direction: column; gap: 14px; justify-content: center; align-items: center; }
         @media(min-width: 768px) { .hero-actions { flex-direction: row; } }
+        .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 36px; }
+        .trust-item { background: #FFFFFF; border: 1px solid var(--border-color); border-radius: 12px; padding: 20px 18px; text-align: center; box-shadow: var(--shadow-sm); }
+        .trust-item strong { display: block; font-size: 1.45rem; color: var(--primary); line-height: 1.15; margin-bottom: 4px; }
+        .trust-item span { font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; }
+        .cred-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+        .cred-stat { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px 10px; text-align: center; }
+        .cred-stat strong { display: block; font-size: 1.38rem; color: var(--primary); line-height: 1.1; margin-bottom: 4px; }
+        .cred-stat span { font-size: 0.78rem; color: var(--text-secondary); font-weight: 600; display: block; }
+        .ethics-box { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 14px; padding: 26px 30px; margin-top: 26px; }
+        .social-links { display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; }
+        .social-btn { width: 40px; height: 40px; background: #F1F5F9; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); transition: all 0.2s; }
+        .social-btn:hover { background: var(--primary); color: #FFFFFF; transform: translateY(-2px); }
+        .social-btn svg { width: 19px; height: 19px; fill: currentColor; }
         .grid-2 { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
         @media(min-width: 900px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
         .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 26px; }

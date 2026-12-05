@@ -302,6 +302,14 @@
         .check-list { list-style: none; text-align: left; }
         .check-list li { margin-bottom: 13px; display: flex; align-items: flex-start; gap: 12px; color: #E2E8F0; }
         .check-list svg { color: #4ADE80; width: 20px; flex-shrink: 0; margin-top: 3px; }
+        .check-list-light li { color: var(--text-primary); }
+        .cred-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+        .cred-stat { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px 10px; text-align: center; }
+        .cred-stat strong { display: block; font-size: 1.4rem; color: var(--primary); line-height: 1.1; margin-bottom: 4px; }
+        .cred-stat span { font-size: 0.78rem; color: var(--text-secondary); font-weight: 600; display: block; }
+        .expert-photo { width: 100%; max-width: 430px; margin: 0 auto; border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-lg); position: relative; background: #1E293B; }
+        .expert-photo img { width: 100%; height: auto; display: block; object-fit: cover; }
+        .expert-label { position: absolute; bottom: 20px; left: 20px; background: var(--primary); color: #FFFFFF; padding: 10px 18px; font-weight: 700; border-radius: 8px; font-size: 0.9rem; }
 
         /* FAQ */
         .faq-item { background: #FFFFFF; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 14px; overflow: hidden; }
@@ -530,6 +538,44 @@
                         <div>
                             <h3 class="mb-1">Publicação e Suporte Contínuo</h3>
                             <p>Seu site vai ao ar no seu próprio domínio (registrado em seu CPF/CNPJ), pronto para receber clientes 24h por dia com manutenção garantida.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUEM DESENVOLVE SEU SITE (AUTORIDADE E CREDIBILIDADE) -->
+        <section id="sobre">
+            <div class="container">
+                <div class="grid-2" style="align-items: center;">
+                    <div>
+                        <div class="expert-photo">
+                            <picture>
+                                <source srcset="/assets/images/foto-victor-siteprofissional.webp" type="image/webp">
+                                <img src="/assets/images/foto-victor-siteprofissional.png" alt="Victor - Desenvolvedor Web e Especialista em Cibersegurança" width="720" height="720" loading="lazy" decoding="async">
+                            </picture>
+                            <div class="expert-label">Victor • Programador &amp; Cibersegurança</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="mb-3">Quem desenvolve o site da sua empresa</h2>
+                        <p class="mb-2">Sou <strong>Victor</strong>, programador web e especialista em Segurança da Informação com <strong>3 graduações na área de tecnologia</strong> e <strong>mais de 10 certificações em Segurança da Informação e Cibersegurança</strong>. Já entreguei mais de 100 projetos digitais com foco em velocidade, blindagem técnica e vendas.</p>
+                        <p class="mb-3">Seu site é programado pessoalmente por mim em código puro, sem intermediários e sem templates genéricos.</p>
+
+                        <div class="cred-stats">
+                            <div class="cred-stat"><strong>3</strong><span>Graduações na Área</span></div>
+                            <div class="cred-stat"><strong>+10</strong><span>Certificações em Segurança</span></div>
+                            <div class="cred-stat"><strong>+100</strong><span>Projetos Digitais</span></div>
+                        </div>
+
+                        <div style="background: #FFFFFF; padding: 22px; border-radius: 12px; border: 1px solid var(--border-color);">
+                            <h3 style="margin-bottom: 14px; color: var(--primary); font-size: 1.05rem;">Formação Acadêmica e Certificações:</h3>
+                            <ul class="check-list check-list-light">
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Análise e Desenvolvimento de Sistemas</strong> — Superior Completo</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Cibersegurança</strong> — Superior Completo</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Engenharia de Software</strong> — Cursando (3ª graduação na área)</span></li>
+                                <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span><strong>Mais de 10 certificações</strong> em Segurança da Informação e Cibersegurança (incluindo Certificado Google)</span></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
