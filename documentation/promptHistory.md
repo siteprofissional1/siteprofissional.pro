@@ -777,3 +777,18 @@ Para manter a confirmação da propriedade, não remova a metatag, mesmo após a
 ```text
 <meta name="google-site-verification" content="igifkELsQhKXWJmKNDX_rbp4Q3Gimg0fBv9hkxeY9AU" />
 ```
+
+### Prompt 6
+```text
+Verificar propriedadehttps://siteprofissional.pro/
+Método de verificação recomendado
+Arquivo HTMLFaça o upload de um arquivo HTML para seu site
+1. Baixe o arquivo:
+2. Faça o upload do arquivo para: https://siteprofissional.pro/
+Para continuar verificado, não remova o arquivo, mesmo após a verificação bem-sucedida.
+[Detalhes completos](https://support.google.com/webmasters/answer/9008080#html_verification)
+
+google-site-verification: google3fe45843936bd83a.html
+
+ainda nao de u certo a verificacacao
+```
