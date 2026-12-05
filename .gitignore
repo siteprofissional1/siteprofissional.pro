@@ -2,6 +2,8 @@
 .env
 ambiente-teste/
 .ag-kit-backups/
+scripts/
+documentation/
 
 # Arquivos legados mantidos apenas localmente
 index - old.html
