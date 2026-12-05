@@ -20,12 +20,18 @@ from __future__ import annotations
 import json
 from pathlib import Path
 from typing import Dict, List
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 DATE_MODIFIED = "2026-12-05"
 DOMAIN = "https://siteprofissional.pro"
 GA_ID = "G-0HMR2DE2SL"
-WHATSAPP_URL = "https://bit.ly/3NFNl6U"
+WHATSAPP_NUMBER = "5514997715865"
+
+
+def make_whatsapp_url(message: str) -> str:
+    """Monta o link oficial do WhatsApp com mensagem personalizada por página/cidade."""
+    return f"https://wa.me/{WHATSAPP_NUMBER}?text={quote(message, safe='')}"
 
 # Catálogo oficial das 58 cidades estratégicas (32 originais + 26 novos polos)
 CITIES: List[Dict] = [
@@ -973,7 +979,7 @@ HEADER_HTML = """    <header>
                     <li><a href="/criacao-de-sites/" class="nav-link{sites_active}">Criação de Sites</a></li>
                     <li><a href="/pentest/" class="nav-link{pentest_active}">Pentest</a></li>
                     <li><a href="/#sobre" class="nav-link">Sobre</a></li>
-                    <li><a href="https://bit.ly/3NFNl6U" class="nav-btn" target="_blank" rel="noopener noreferrer">WhatsApp Direto</a></li>
+                    <li><a href="{whatsapp_url}" class="nav-btn" target="_blank" rel="noopener noreferrer">WhatsApp Direto</a></li>
                 </ul>
             </nav>
             <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobileMenu">
@@ -985,13 +991,13 @@ HEADER_HTML = """    <header>
             <a href="/criacao-de-sites/">Criação de Sites</a>
             <a href="/pentest/">Pentest &amp; Segurança</a>
             <a href="/#sobre">Sobre o Victor</a>
-            <a href="https://bit.ly/3NFNl6U" class="nav-btn" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+            <a href="{whatsapp_url}" class="nav-btn" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
         </div>
     </header>"""
 
 CHECK_SVG = '<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>'
 
-WHATSAPP_FLOAT_HTML = """    <a href="https://bit.ly/3NFNl6U" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp com o desenvolvedor Victor">
+WHATSAPP_FLOAT_HTML = """    <a href="{whatsapp_url}" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp com o desenvolvedor Victor">
         <svg fill="currentColor" viewBox="0 0 24 24" style="width: 30px; height: 30px;">
             <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
         </svg>
@@ -1009,6 +1015,9 @@ def build_programador_city_page(city: Dict) -> str:
     canonical = f"{DOMAIN}/programador/{city['slug']}/"
     title = make_site_title(city)
     description = make_site_description(city)
+    whatsapp_url = make_whatsapp_url(
+        f"Oi Victor, vim pela página de Criação de Sites {loc_uf} (siteprofissional.pro) e quero ter um site profissional para minha empresa."
+    )
     is_hq = city.get("is_hq", False)
     pentest_href = f"/pentest/{city['slug']}/" if city["slug"] in PENTEST_SLUGS else "/pentest/"
     pentest_cta_label = (
@@ -1235,7 +1244,7 @@ def build_programador_city_page(city: Dict) -> str:
 </head>
 <body>
 
-{HEADER_HTML.format(sites_active=" active", pentest_active="")}
+{HEADER_HTML.format(sites_active=" active", pentest_active="", whatsapp_url=whatsapp_url)}
 
     <main>
         <div class="container">
@@ -1260,7 +1269,7 @@ def build_programador_city_page(city: Dict) -> str:
                         Desenvolvimento web sob medida em código puro para {city['profile']} {loc_uf}. Sites ultrarrápidos, seguros e estruturados para o Google e as Inteligências Artificiais indicarem sua empresa e gerarem novos clientes no WhatsApp.
                     </p>
                     <div class="hero-actions">
-                        <a href="{WHATSAPP_URL}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px 34px;">
+                        <a href="{whatsapp_url}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px 34px;">
                             Solicitar Orçamento no WhatsApp
                         </a>
                         <a href="/criacao-de-sites/" class="btn btn-outline" style="padding: 17px 26px;">
@@ -1406,7 +1415,7 @@ def build_programador_city_page(city: Dict) -> str:
                             <li>{CHECK_SVG}<span><strong>Mobile First + SSL:</strong> visual perfeito no celular com criptografia HTTPS.</span></li>
                             <li>{CHECK_SVG}<span><strong>Suporte contínuo:</strong> atualizações inclusas (contrato inicial de 12 meses).</span></li>
                         </ul>
-                        <a href="{WHATSAPP_URL}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px; font-size: 1.1rem;">
+                        <a href="{whatsapp_url}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px; font-size: 1.1rem;">
                             Quero Meu Site Profissional
                         </a>
                     </div>
@@ -1454,7 +1463,7 @@ def build_programador_city_page(city: Dict) -> str:
                 <p style="color: #BFDBFE; max-width: 660px; margin: 0 auto 34px; font-size: 1.12rem;">
                     Destaque sua marca no Google e nas IAs e receba contatos de clientes qualificados diretamente no WhatsApp.
                 </p>
-                <a href="{WHATSAPP_URL}" class="btn" target="_blank" rel="noopener noreferrer" style="background: var(--cta-color); color: white; padding: 18px 36px; font-size: 1.15rem; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
+                <a href="{whatsapp_url}" class="btn" target="_blank" rel="noopener noreferrer" style="background: var(--cta-color); color: white; padding: 18px 36px; font-size: 1.15rem; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
                     Falar com Victor no WhatsApp
                 </a>
             </div>
@@ -1484,7 +1493,7 @@ def build_programador_city_page(city: Dict) -> str:
         </div>
     </footer>
 
-{WHATSAPP_FLOAT_HTML}
+{WHATSAPP_FLOAT_HTML.format(whatsapp_url=whatsapp_url)}
 {COMMON_JS}
 </body>
 </html>
@@ -1502,6 +1511,9 @@ def build_pentest_city_page(city: Dict) -> str:
     canonical = f"{DOMAIN}/pentest/{city['slug']}/"
     title = make_pentest_title(city)
     description = make_pentest_description(city)
+    whatsapp_url = make_whatsapp_url(
+        f"Oi Victor, vim pela página de Pentest {loc_uf} (siteprofissional.pro) e quero testar a segurança do site/sistema da minha empresa."
+    )
     is_hq = city.get("is_hq", False)
 
     # Seleciona vizinhos que também possuem página de Pentest
@@ -1677,7 +1689,7 @@ def build_pentest_city_page(city: Dict) -> str:
 </head>
 <body>
 
-{HEADER_HTML.format(sites_active="", pentest_active=" active")}
+{HEADER_HTML.format(sites_active="", pentest_active=" active", whatsapp_url=whatsapp_url)}
 
     <main>
         <div class="container">
@@ -1702,7 +1714,7 @@ def build_pentest_city_page(city: Dict) -> str:
                         Auditoria ofensiva ética (OWASP Top 10) para {city['profile']} {loc_uf}. Identificamos vulnerabilidades em sites, WordPress, lojas virtuais e sistemas web antes que invasores comprometam seus dados ou sua reputação.
                     </p>
                     <div class="hero-actions">
-                        <a href="{WHATSAPP_URL}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px 34px;">
+                        <a href="{whatsapp_url}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px 34px;">
                             Solicitar Orçamento de Pentest
                         </a>
                         <a href="/pentest/" class="btn btn-outline" style="padding: 17px 26px;">
@@ -1776,7 +1788,7 @@ def build_pentest_city_page(city: Dict) -> str:
                             <li>{CHECK_SVG}<span><strong>Orientação de correção + reteste:</strong> validação real após os ajustes.</span></li>
                             <li>{CHECK_SVG}<span><strong>Sigilo absoluto:</strong> toda documentação é entregue exclusivamente ao contratante.</span></li>
                         </ul>
-                        <a href="{WHATSAPP_URL}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px; font-size: 1.1rem;">
+                        <a href="{whatsapp_url}" class="btn btn-cta" target="_blank" rel="noopener noreferrer" style="padding: 18px; font-size: 1.1rem;">
                             Pedir Proposta de Pentest {loc}
                         </a>
                     </div>
@@ -1824,7 +1836,7 @@ def build_pentest_city_page(city: Dict) -> str:
                 <p style="color: #CBD5E1; max-width: 660px; margin: 0 auto 34px; font-size: 1.12rem;">
                     Solicite agora o levantamento gratuito de escopo e descubra possíveis brechas antes que se tornem um prejuízo.
                 </p>
-                <a href="{WHATSAPP_URL}" class="btn" target="_blank" rel="noopener noreferrer" style="background: var(--cta-color); color: white; padding: 18px 36px; font-size: 1.15rem; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
+                <a href="{whatsapp_url}" class="btn" target="_blank" rel="noopener noreferrer" style="background: var(--cta-color); color: white; padding: 18px 36px; font-size: 1.15rem; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
                     Falar com Victor no WhatsApp
                 </a>
             </div>
@@ -1854,7 +1866,7 @@ def build_pentest_city_page(city: Dict) -> str:
         </div>
     </footer>
 
-{WHATSAPP_FLOAT_HTML}
+{WHATSAPP_FLOAT_HTML.format(whatsapp_url=whatsapp_url)}
 {COMMON_JS}
 </body>
 </html>
@@ -1881,6 +1893,9 @@ def build_programador_hub() -> str:
         140,
         158,
         "programador hub description",
+    )
+    whatsapp_url = make_whatsapp_url(
+        "Oi Victor, vim pela página de Cidades Atendidas do siteprofissional.pro e quero um orçamento de site profissional para minha empresa."
     )
 
     regional = [c for c in CITIES if c["group"] == "regional"]
@@ -1994,7 +2009,7 @@ def build_programador_hub() -> str:
 </head>
 <body>
 
-{HEADER_HTML.format(sites_active=" active", pentest_active="")}
+{HEADER_HTML.format(sites_active=" active", pentest_active="", whatsapp_url=whatsapp_url)}
 
     <main>
         <div class="container">
@@ -2013,7 +2028,7 @@ def build_programador_hub() -> str:
                     Atendemos empresas, clínicas, escritórios e profissionais liberais de <strong>qualquer cidade do Brasil</strong> direto com o programador Victor. Mesmo que sua cidade não esteja listada abaixo, basta chamar no WhatsApp.
                 </p>
                 <div class="hero-actions">
-                    <a href="{WHATSAPP_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-cta" style="padding: 16px 30px;">Solicitar Orçamento no WhatsApp</a>
+                    <a href="{whatsapp_url}" target="_blank" rel="noopener noreferrer" class="btn btn-cta" style="padding: 16px 30px;">Solicitar Orçamento no WhatsApp</a>
                     <a href="/pentest/" class="btn btn-outline" style="padding: 15px 24px;">Ver Pentest &amp; Segurança Web</a>
                 </div>
             </div>
@@ -2062,7 +2077,7 @@ def build_programador_hub() -> str:
         </div>
     </footer>
 
-{WHATSAPP_FLOAT_HTML}
+{WHATSAPP_FLOAT_HTML.format(whatsapp_url=whatsapp_url)}
 {COMMON_JS}
 </body>
 </html>

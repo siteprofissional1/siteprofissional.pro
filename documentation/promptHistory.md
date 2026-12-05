@@ -735,3 +735,9 @@ o objetivo principal é conseguir mais clientes tanto para criar site quanto par
 - **Expansão de Cidades:** ~58 cidades em `/programador/<cidade>/` (32 atuais + polos regionais próximos de Ourinhos + maiores polos econômicos do interior/regiões metropolitanas) + 20 principais polos empresariais em `/pentest/<cidade>/`.
 - **GEO e Crawlers de IA:** Liberar busca em tempo real + treinamento no `robots.txt` + criar `llms.txt` e `llms-full.txt` na raiz + corrigir GA4 (`G-0HMR2DE2SL`) + mover `local-seo-ourinhos-landing-page.md` para `/documentation/`.
 - **Arquitetura e Deploy:** Manter 100% estático (HTML, CSS e JS puros para GitHub Pages), validar tudo localmente e publicar via `commit + push`.
+
+### Prompt 2
+```text
+importante ter mensagem de whatsapp personalizada sobre cada pagina para mim saber de onde a pessoa ta vindo... algo tipo oi vim pelo site na pagina de sites e quero ter um site pra minha empresa
+ou tipo oi vim pela pagina de pentest e quero testar a seguranca da minha empresa
+```

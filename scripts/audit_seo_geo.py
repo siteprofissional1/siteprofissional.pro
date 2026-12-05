@@ -140,6 +140,10 @@ def audit_html(path: Path, is_404: bool = False) -> List[str]:
             errors.append(f"[{rel}] GA4 {GA_ID} ausente")
         if "G-XXXXXXXXXX" in raw:
             errors.append(f"[{rel}] Placeholder G-XXXXXXXXXX ainda presente!")
+        if "https://wa.me/5514997715865?text=" not in raw:
+            errors.append(f"[{rel}] Link WhatsApp personalizado ausente")
+        if "bit.ly/3NFNl6U" in raw:
+            errors.append(f"[{rel}] Link genérico bit.ly/3NFNl6U ainda presente")
     else:
         if "noindex" not in inspector.meta_robots.lower():
             errors.append(f"[{rel}] 404.html precisa de meta robots noindex")
