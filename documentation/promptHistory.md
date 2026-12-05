@@ -741,3 +741,39 @@ o objetivo principal é conseguir mais clientes tanto para criar site quanto par
 importante ter mensagem de whatsapp personalizada sobre cada pagina para mim saber de onde a pessoa ta vindo... algo tipo oi vim pelo site na pagina de sites e quero ter um site pra minha empresa
 ou tipo oi vim pela pagina de pentest e quero testar a seguranca da minha empresa
 ```
+
+### Prompt 3
+```text
+qual coloco e o q coloco Selecionar tipo de propriedade
+Domínio
+Todos os URLs em todos os subdomínios (m., www. …)
+Todos os URLs HTTPS ou HTTP
+Verificação DNS obrigatória
+ou
+Prefixo do URL
+Somente URLs do endereço inserido
+Somente URLs do protocolo especificado
+Vários métodos de verificação permitidos
+```
+
+### Prompt 4
+```text
+Verificar propriedadehttps://siteprofissional.pro/
+Método de verificação recomendado
+Arquivo HTMLFaça o upload de um arquivo HTML para seu site
+1. Baixe o arquivo:
+2. Faça o upload do arquivo para: https://siteprofissional.pro/
+Para continuar verificado, não remova o arquivo, mesmo após a verificação bem-sucedida.
+[Detalhes completos](https://support.google.com/webmasters/answer/9008080#html_verification)
+Outros métodos de verificação
+Tag HTMLAdicionar uma metatag à página inicial do seu site
+1. Copie a metatag abaixo e cole-a na seção <head> da página inicial do seu site, antes da primeira seção <body>.
+2. Clique em Verificar abaixo.
+Para manter a confirmação da propriedade, não remova a metatag, mesmo após a verificação ser concluída.
+[Detalhes completos](https://support.google.com/webmasters/answer/9008080#meta_tag_verification)
+```
+
+### Prompt 5
+```text
+<meta name="google-site-verification" content="igifkELsQhKXWJmKNDX_rbp4Q3Gimg0fBv9hkxeY9AU" />
+```
