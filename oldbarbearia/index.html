@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propostas de Site — Old Barbearia (Ourinhos, SP)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0b0e">
+  <script>if(localStorage.getItem('oldbarbearia-theme')==='light'){document.documentElement.setAttribute('data-theme','light');}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0b0e;
+      --surface: #111318;
+      --text: #f5f7fa;
+      --muted: #a3aab8;
+      --border: rgba(255, 255, 255, 0.12);
+      --blue: #2563eb;
+      --red: #dc2626;
+      --credit-blue: #3b82f6;
+      color-scheme: dark;
+    }
+    html[data-theme="light"] {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --credit-blue: #2563eb;
+      color-scheme: light;
+    }
+    @keyframes barberSpin {
+      from { background-position: 0 0; }
+      to { background-position: 64px 0; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      line-height: 1.6;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .barber-ribbon {
+      width: 100%;
+      height: 5px;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        var(--red) 0px, var(--red) 10px,
+        #ffffff 10px, #ffffff 16px,
+        var(--blue) 16px, var(--blue) 26px,
+        #ffffff 26px, #ffffff 32px
+      );
+      background-size: 64px 64px;
+      animation: barberSpin 2.6s linear infinite;
+    }
+    .topbar {
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem 0;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .theme-btn:hover { border-color: var(--blue); }
+    .theme-btn svg { width: 17px; height: 17px; }
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+      flex: 1;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #60a5fa;
+      margin-bottom: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    html[data-theme="light"] .eyebrow { color: var(--blue); }
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      margin-bottom: 1rem;
+    }
+    .lead {
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 2.75rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--blue);
+      border-radius: 8px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--red);
+    }
+    .card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.55rem;
+    }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .btn {
+      margin-top: auto;
+      display: inline-flex;
+      justify-content: center;
+      padding: 0.85rem 1.25rem;
+      border-radius: 4px;
+      background: var(--red);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .btn:hover { background: #b91c1c; }
+    .btn-blue { background: var(--blue); }
+    .btn-blue:hover { background: #1d4ed8; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--credit-blue);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="barber-ribbon" aria-hidden="true"></div>
+  <div class="topbar">
+    <button class="theme-btn" type="button" id="themeBtn" aria-label="Alternar tema" title="Alternar entre fundo preto e branco">
+      <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"></circle>
+        <line x1="12" y1="2" x2="12" y2="5"></line>
+        <line x1="12" y1="19" x2="12" y2="22"></line>
+        <line x1="4.22" y1="4.22" x2="6.34" y2="6.34"></line>
+        <line x1="17.66" y1="17.66" x2="19.78" y2="19.78"></line>
+        <line x1="2" y1="12" x2="5" y2="12"></line>
+        <line x1="19" y1="12" x2="22" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="6.34" y2="17.66"></line>
+        <line x1="17.66" y1="6.34" x2="19.78" y2="4.22"></line>
+      </svg>
+      <svg id="iconMoon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <main class="container">
+    <span class="eyebrow">Apresentação de Propostas · Old Barbearia</span>
+    <h1>Duas opções de site profissional para o Daniel</h1>
+    <p class="lead">
+      Ambas as propostas abrem por padrão em fundo preto com identidade clássica de barbearia (azul, vermelho e barber pole animado), botão no topo direito para alternar para fundo branco, SEO/GEO completo para Ourinhos/SP e 12 fotos reais padronizadas olhando para a esquerda.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Proposta 01 · Landing Page Onepage</span>
+        <h2>Página Única de Alta Conversão</h2>
+        <p>Direto ao ponto para clientes vindos do Google ou Instagram agendarem em segundos pelo WhatsApp.</p>
+        <ul>
+          <li>— Fundo preto padrão + botão Preto/Branco no topo direito</li>
+          <li>— Cores azul e vermelho + barber pole animado</li>
+          <li>— Serviços, 12 cortes, sobre o Daniel, mapa e FAQ em 1 página</li>
+        </ul>
+        <a class="btn" href="01-landing-page/index.html">Abrir Proposta 01 (Onepage)</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Proposta 02 · Site Institucional Completo</span>
+        <h2>Site Multi-páginas Profissional</h2>
+        <p>Estrutura institucional completa com 5 páginas dedicadas para fortalecer autoridade local no Google e em IAs.</p>
+        <ul>
+          <li>— Fundo preto padrão + botão Preto/Branco no topo direito</li>
+          <li>— 5 páginas: Início, Serviços, Galeria, Sobre e Contato</li>
+          <li>— Sitemap multi-URL, BreadcrumbList, Schema.org e GEO</li>
+        </ul>
+        <a class="btn btn-blue" href="02-institucional/index.html">Abrir Proposta 02 (Institucional)</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    SITE DESENVOLVIDO POR <a href="https://siteprofissional.pro" target="_blank" rel="noopener noreferrer">SITEPROFISSIONAL.PRO</a>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeBtn');
+    const iconSun = document.getElementById('iconSun');
+    const iconMoon = document.getElementById('iconMoon');
+    const sync = () => {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      iconSun.style.display = isLight ? 'none' : 'block';
+      iconMoon.style.display = isLight ? 'block' : 'none';
+      btn.setAttribute('aria-label', isLight ? 'Mudar para fundo preto' : 'Mudar para fundo branco');
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('oldbarbearia-theme', 'dark');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+        localStorage.setItem('oldbarbearia-theme', 'light');
+      }
+      sync();
+    });
+  </script>
+</body>
+</html>
