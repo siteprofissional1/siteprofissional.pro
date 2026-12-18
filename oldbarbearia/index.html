@@ -121,7 +121,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.5rem;
     }
     .card {
@@ -170,6 +170,8 @@
     .btn:hover { background: #b91c1c; }
     .btn-blue { background: var(--blue); }
     .btn-blue:hover { background: #1d4ed8; }
+    .btn-green { background: #16a34a; }
+    .btn-green:hover { background: #15803d; }
     footer {
       border-top: 1px solid var(--border);
       padding: 1.5rem;
@@ -183,7 +185,7 @@
       font-weight: 700;
       text-decoration: underline;
     }
-    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+    @media (max-width: 920px) { .grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -237,6 +239,18 @@
           <li>— Sitemap multi-URL, BreadcrumbList, Schema.org e GEO</li>
         </ul>
         <a class="btn btn-blue" href="02-institucional/index.html">Abrir Proposta 02 (Institucional)</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Bônus · Link da Bio (/bio)</span>
+        <h2>Cartão Digital estilo Linktree</h2>
+        <p>Página rápida para colocar na bio do Instagram com botão direto pro WhatsApp, site oficial, horários e rota no mapa.</p>
+        <ul>
+          <li>— Status automático (Aberto agora / Fechado)</li>
+          <li>— Botão direto pro WhatsApp, Site, Maps e Redes</li>
+          <li>— Endereço copiável + amostra de cortes</li>
+        </ul>
+        <a class="btn btn-green" href="bio/index.html">Abrir Página /bio (Linktree)</a>
       </article>
     </div>
   </main>

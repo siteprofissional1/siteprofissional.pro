@@ -1,0 +1,557 @@
+/* ==========================================================================
+   Old Barbearia — Página de Bio (Linktree Profissional)
+   Paleta: Fundo preto padrão + botão para fundo branco, acentos azul e vermelho
+   ========================================================================== */
+
+:root {
+  --bg: #0a0b0e;
+  --bg-accent: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.14), transparent 58%);
+  --surface: #111318;
+  --surface-hover: #171a22;
+  --text: #f5f7fa;
+  --muted: #a3aab8;
+  --border: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --blue: #2563eb;
+  --blue-hover: #1d4ed8;
+  --red: #dc2626;
+  --red-hover: #b91c1c;
+  --whatsapp: #16a34a;
+  --whatsapp-hover: #15803d;
+  --status-open: #22c55e;
+  --status-closed: #f59e0b;
+  --credit-blue: #3b82f6;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+/* Tema claro (ativado pelo botão no topo direito) */
+html[data-theme="light"] {
+  --bg: #fafaf9;
+  --bg-accent: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.08), transparent 58%);
+  --surface: #ffffff;
+  --surface-hover: #f3f4f6;
+  --text: #111318;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --credit-blue: #2563eb;
+  --shadow: 0 10px 28px rgba(17, 19, 24, 0.08);
+  color-scheme: light;
+}
+
+/* Animação contínua do barber pole no topo */
+@keyframes barberSpin {
+  from { background-position: 0 0; }
+  to { background-position: 64px 0; }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: var(--bg-accent);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Faixa clássica de barbearia */
+.barber-ribbon {
+  width: 100%;
+  height: 5px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--red) 0px, var(--red) 10px,
+    #ffffff 10px, #ffffff 16px,
+    var(--blue) 16px, var(--blue) 26px,
+    #ffffff 26px, #ffffff 32px
+  );
+  background-size: 64px 64px;
+  animation: barberSpin 2.6s linear infinite;
+}
+
+/* Barra superior com botões de compartilhar e alternar tema */
+.topbar {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.topbar-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--status-open);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.status-dot.is-closed {
+  background: var(--status-closed);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--blue);
+  background: var(--surface-hover);
+}
+
+.icon-btn:active {
+  transform: scale(0.96);
+}
+
+.icon-btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Container central estreito estilo Linktree (mobile-first) */
+.bio-shell {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Cabeçalho do perfil */
+.profile {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.avatar-wrap {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, var(--red), #ffffff 50%, var(--blue));
+  box-shadow: var(--shadow);
+  margin-bottom: 0.25rem;
+}
+
+.avatar-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  background: #0a0b0e;
+}
+
+.profile-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #60a5fa;
+}
+
+html[data-theme="light"] .profile-eyebrow {
+  color: var(--blue);
+}
+
+.profile h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.profile-desc {
+  color: var(--muted);
+  font-size: 0.94rem;
+  max-width: 38ch;
+}
+
+/* Lista principal de links */
+.links-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.link-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  width: 100%;
+  padding: 1rem 1.15rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.16s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.link-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.link-btn:active {
+  transform: translateY(0);
+}
+
+.link-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+
+html[data-theme="light"] .link-icon {
+  background: #f3f4f6;
+}
+
+.link-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.link-content {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  flex: 1;
+  min-width: 0;
+}
+
+.link-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+.link-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.link-arrow {
+  color: var(--muted);
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+/* Destaque principal: WhatsApp */
+.link-btn--whatsapp {
+  background: var(--whatsapp);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.link-btn--whatsapp:hover {
+  background: var(--whatsapp-hover);
+  border-color: transparent;
+}
+
+.link-btn--whatsapp .link-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.link-btn--whatsapp .link-sub,
+.link-btn--whatsapp .link-arrow {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Destaque secundário: Site Oficial */
+.link-btn--site {
+  background: var(--blue);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.link-btn--site:hover {
+  background: var(--blue-hover);
+  border-color: transparent;
+}
+
+.link-btn--site .link-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.link-btn--site .link-sub,
+.link-btn--site .link-arrow {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* Cards de informações (Horários, Serviços, Endereço) */
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--red);
+  border-radius: 12px;
+  padding: 1.2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-heading {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.hours-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px dashed var(--border);
+}
+
+.hours-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.hours-list strong {
+  font-weight: 600;
+}
+
+.hours-list span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+/* Tags de serviços */
+.tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.service-tag {
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--text);
+}
+
+/* Linha de endereço com botão de copiar */
+.address-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.address-text {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.address-text strong {
+  display: block;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.copy-btn {
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.copy-btn:hover {
+  border-color: var(--blue);
+  background: var(--surface-hover);
+}
+
+/* Mini galeria de cortes */
+.gallery-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gallery-header a {
+  font-size: 0.8rem;
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .gallery-header a {
+  color: var(--blue);
+}
+
+.gallery-header a:hover {
+  text-decoration: underline;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+}
+
+.gallery-grid a {
+  display: block;
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.gallery-grid a:hover img {
+  transform: scale(1.06);
+}
+
+/* Rodapé obrigatório */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.35rem 1.25rem;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--credit-blue);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Feedback flutuante (toast) */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translate(-50%, 16px);
+  background: #111318;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 50;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 420px) {
+  .profile h1 {
+    font-size: 1.75rem;
+  }
+  .gallery-grid {
+    gap: 0.4rem;
+  }
+}
