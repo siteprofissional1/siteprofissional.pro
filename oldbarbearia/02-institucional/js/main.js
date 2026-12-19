@@ -67,28 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 3. Filtros da galeria
-  const filterButtons = document.querySelectorAll('[data-filter]');
-  const galleryCards = document.querySelectorAll('[data-category]');
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const target = btn.getAttribute('data-filter');
-
-      filterButtons.forEach((b) => {
-        b.classList.toggle('is-active', b === btn);
-        b.setAttribute('aria-pressed', String(b === btn));
-      });
-
-      galleryCards.forEach((card) => {
-        const categories = (card.getAttribute('data-category') || '').split(' ');
-        const match = target === 'todos' || categories.includes(target);
-        card.classList.toggle('is-hidden', !match);
-      });
-    });
-  });
-
-  // 4. Lightbox acessível
+  // 3. Lightbox acessível (galeria unificada sem filtros)
   const lightbox = document.querySelector('[data-lightbox]');
   const lightboxImg = document.querySelector('[data-lightbox-img]');
   const lightboxCaption = document.querySelector('[data-lightbox-caption]');
