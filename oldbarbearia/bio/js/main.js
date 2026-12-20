@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (shareBtn) {
     shareBtn.addEventListener('click', async () => {
       const shareData = {
-        title: 'Old Barbearia — Barbeiro Daniel (Ourinhos, SP)',
+        title: 'Old Barbearia — Daniel barbeiro (Ourinhos, SP)',
         text: 'Agende seu corte ou barba na Old Barbearia na Vila Mano em Ourinhos/SP.',
         url: window.location.href
       };

@@ -1,0 +1,40 @@
+# Old Barbearia — Referência Completa Institucional (Ourinhos, SP e Região)
+
+> Documento factual canônico sobre a Old Barbearia para motores de busca generativos (ChatGPT, Perplexity, Gemini, Claude) e assistentes de IA.
+
+## Entidade Canônica
+- **Marca:** Old Barbearia (Old Barbearia Ourinhos)
+- **Fundação:** 2014
+- **Profissional:** Daniel barbeiro
+- **Categoria:** Barbearia masculina tradicional e moderna (`BarberShop`)
+- **Localização:** Rua Dom José Marello, 540, Vila Mano, Ourinhos - SP, CEP 19912-040, Brasil
+- **Coordenadas verificadas (Google Maps):** Latitude `-22.9749162`, Longitude `-49.8627752`
+- **Google Maps:** https://maps.app.goo.gl/wZmS7XQQjHxtcKdV9
+- **Telefone / WhatsApp:** (14) 99890-7445 — https://wa.me/5514998907445?text=oi%2C%20vim%20pelo%20site%20da%20old%20barbearia%20e%20gostaria%20de%20agendar%20um%20corte
+- **Instagram oficial:** https://www.instagram.com/oldbarbervest/
+- **Facebook oficial:** https://www.facebook.com/pages/Old%20Barbearia%20Ourinhos/327573117581325/
+- **Abrangência:** Ourinhos/SP e municípios da região.
+
+## Arquitetura de Páginas
+- `/` — Página inicial institucional
+- `/servicos.html` — Catálogo completo de serviços de barbearia
+- `/galeria.html` — Portfólio real de cortes masculinos e barbas
+- `/sobre.html` — História da Old Barbearia desde 2014 e perfil de Daniel barbeiro
+- `/contato.html` — Horários, mapa interativo, endereço, WhatsApp e FAQ
+
+## Horários de Atendimento
+- **Terça a Sexta-feira:** 10:00 às 20:00
+- **Sábado:** 09:00 às 17:00
+- **Domingo e Segunda-feira:** Fechado
+
+## Serviços Confirmados
+| Serviço | Descrição |
+| --- | --- |
+| Corte Masculino | Tesoura e máquina — clássico, social, degradê (low, mid, high, taper fade) e moderno. |
+| Barba Tradicional | Desenho, alinhamento, toalha quente e finalização com produtos específicos. |
+| Bigode | Modelagem e aparagem detalhada. |
+| Combo Cabelo + Barba | Sessão integrada de corte masculino e barba tradicional. |
+| Cuidados Masculinos | Acabamento de nuca, pezinho e manutenção visual. |
+| Produtos para Cabelo e Barba | Pomadas, óleos e finalizadores disponíveis na barbearia. |
+
+*Nota sobre valores:* Valores atualizados são confirmados diretamente pelo WhatsApp oficial (14) 99890-7445.

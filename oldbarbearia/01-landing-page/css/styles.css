@@ -265,6 +265,31 @@ html[data-theme="light"] .eyebrow {
   border-color: var(--barber-red-hover);
 }
 
+/* Pulso vermelho suave contínuo para o CTA principal "Agendar corte" */
+@keyframes ctaPulseRed {
+  0%, 100% {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.65), 0 6px 18px rgba(220, 38, 38, 0.28);
+  }
+  50% {
+    background-color: #ef4444;
+    border-color: #f87171;
+    box-shadow: 0 0 0 10px rgba(220, 38, 38, 0), 0 8px 24px rgba(239, 68, 68, 0.48);
+  }
+}
+
+.btn-pulse-red {
+  animation: ctaPulseRed 1.85s ease-in-out infinite;
+}
+
+.btn-pulse-red:hover {
+  animation-play-state: paused;
+  background-color: var(--barber-red-hover);
+  border-color: var(--barber-red-hover);
+  box-shadow: 0 8px 24px rgba(220, 38, 38, 0.42);
+}
+
 .btn-secondary {
   background-color: transparent;
   color: var(--text);
@@ -305,11 +330,13 @@ html[data-theme="light"] .eyebrow {
 }
 
 .brand img {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   object-fit: cover;
-  border: 1px solid var(--barber-blue);
+  border: 1.5px solid var(--barber-blue);
+  background: #0a0b0e;
+  flex-shrink: 0;
 }
 
 .brand-text {
@@ -472,58 +499,40 @@ html[data-theme="light"] .eyebrow {
   gap: 0.85rem;
 }
 
-/* Card Editorial de Marca no Hero (Logo Oficial + Barbeiro Daniel sem esticar resolução) */
+/* Card Editorial no Hero: foto em alta resolução do Daniel barbeiro + identidade Old Barbearia */
 .hero-brand-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-top: 3px solid var(--barber-blue);
   border-radius: var(--radius-md);
-  padding: 2.75rem 2rem 2rem;
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
-.hero-brand-logo-wrap {
-  width: 196px;
-  height: 196px;
-  border-radius: 50%;
-  background: #0a0b0e;
+.hero-daniel-frame {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
   border: 2px solid var(--barber-red);
-  padding: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: #0a0b0e;
 }
 
-.hero-brand-logo-wrap img {
+.hero-daniel-frame img {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
 }
 
-.hero-brand-title {
-  font-family: var(--font-serif);
-  font-size: 1.55rem;
-  font-weight: 700;
-  color: var(--text);
-}
-
-.hero-brand-sub {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--text-subtle);
-  margin-top: 0.25rem;
-}
-
-.hero-barber-strip {
+.hero-brand-footer {
   width: 100%;
-  padding-top: 1.35rem;
+  padding-top: 1.15rem;
   border-top: 1px solid var(--border);
   display: flex;
   align-items: center;
@@ -532,25 +541,38 @@ html[data-theme="light"] .eyebrow {
   text-align: left;
 }
 
-.hero-barber-strip img {
-  width: 58px;
-  height: 58px;
+.hero-brand-logo-badge {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: #0a0b0e;
+  border: 2px solid var(--barber-blue);
+  padding: 3px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.hero-brand-logo-badge img {
+  width: 100%;
+  height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid var(--barber-blue);
-  flex-shrink: 0;
 }
 
-.hero-barber-strip strong {
+.hero-brand-footer strong {
   display: block;
-  font-size: 0.95rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
   color: var(--text);
+  line-height: 1.2;
 }
 
-.hero-barber-strip span {
+.hero-brand-footer span {
   display: block;
   font-size: 0.8rem;
   color: var(--text-muted);
+  margin-top: 0.2rem;
 }
 
 /* --------------------------------------------------------------------------
@@ -657,17 +679,19 @@ html[data-theme="light"] .fact-label {
 }
 
 .section-footer-cta {
-  margin-top: 2.25rem;
+  margin-top: 2.5rem;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
 }
 
 .section-footer-cta p {
-  font-size: 0.94rem;
+  font-size: 0.96rem;
   color: var(--text-muted);
+  max-width: 52ch;
 }
 
 /* --------------------------------------------------------------------------
@@ -716,8 +740,8 @@ html[data-theme="light"] .fact-label {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.85rem;
 }
 
 .gallery-card {
@@ -734,72 +758,87 @@ html[data-theme="light"] .fact-label {
   border-color: var(--barber-blue);
 }
 
-.gallery-card.is-hidden {
+.gallery-card.is-hidden,
+.gallery-card.is-collapsed {
   display: none;
 }
 
 .gallery-card img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   transition: transform 0.45s var(--ease);
 }
 
 .gallery-card:hover img {
-  transform: scale(1.03);
+  transform: scale(1.04);
 }
 
-.gallery-card figcaption {
-  padding: 0.65rem 0.85rem;
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  font-size: 0.8rem;
-  color: var(--text-muted);
+.gallery-more-wrap {
+  margin-top: 2.25rem;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  text-align: center;
 }
 
-.gallery-card figcaption strong {
-  color: var(--text);
-  font-weight: 600;
+.gallery-count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-subtle);
+  letter-spacing: 0.06em;
+}
+
+.btn-load-more {
+  min-width: 220px;
 }
 
 /* --------------------------------------------------------------------------
-   SOBRE O BARBEIRO DANIEL
+   SOBRE O DANIEL BARBEIRO
    -------------------------------------------------------------------------- */
 .about-layout {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 4rem;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 3.5rem;
   align-items: start;
 }
 
 .barber-profile {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 3px solid var(--barber-blue);
+  border-top: 3px solid var(--barber-blue);
   border-radius: var(--radius-md);
-  padding: 2rem;
+  padding: 1.5rem;
+}
+
+.barber-portrait-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid var(--barber-red);
+  margin-bottom: 1.35rem;
+  background: #0a0b0e;
+}
+
+.barber-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .barber-header {
   display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.15rem;
   border-bottom: 1px solid var(--border);
-}
-
-.barber-avatar {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--barber-red);
-  flex-shrink: 0;
 }
 
 .barber-meta h3 {
@@ -855,8 +894,12 @@ html[data-theme="light"] .barber-meta span {
   max-width: 60ch;
 }
 
-.about-story p:last-of-type {
-  margin-bottom: 1.75rem;
+.about-story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.75rem;
 }
 
 /* --------------------------------------------------------------------------
@@ -917,8 +960,9 @@ html[data-theme="light"] .barber-meta span {
 .location-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.75rem;
-  margin-top: 1.25rem;
+  margin-top: 1.35rem;
 }
 
 .map-frame {
@@ -997,10 +1041,18 @@ html[data-theme="light"] .barber-meta span {
 
 .cta-band-inner {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 2.25rem;
+  justify-content: center;
+  text-align: center;
+  gap: 1.65rem;
+}
+
+.cta-band-inner .cta-actions {
+  display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
 }
 
 .cta-brand-group {
@@ -1028,7 +1080,8 @@ html[data-theme="light"] .barber-meta span {
 
 .cta-band p {
   color: var(--text-muted);
-  max-width: 52ch;
+  max-width: 54ch;
+  margin-inline: auto;
 }
 
 .site-footer {
@@ -1136,11 +1189,19 @@ html[data-theme="light"] .barber-meta span {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem;
+  gap: 0.75rem;
   font-size: 0.88rem;
   color: var(--text-muted);
 }
 
+.lightbox-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.lightbox-nav,
 .lightbox-close {
   padding: 0.35rem 0.75rem;
   border: 1px solid var(--border-strong);
@@ -1148,6 +1209,55 @@ html[data-theme="light"] .barber-meta span {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--text);
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.lightbox-nav:hover,
+.lightbox-close:hover {
+  border-color: var(--barber-blue);
+  background: var(--surface-subtle);
+}
+
+/* --------------------------------------------------------------------------
+   BOTÃO FLUTUANTE OFICIAL DO WHATSAPP (INFERIOR DIREITO)
+   -------------------------------------------------------------------------- */
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 160;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25D366;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4), 0 2px 8px rgba(0, 0, 0, 0.32);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  transition: transform 0.2s var(--ease), background-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.52), 0 4px 10px rgba(0, 0, 0, 0.36);
+}
+
+.whatsapp-float:active {
+  transform: scale(0.97);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #25D366;
+  outline-offset: 4px;
+}
+
+.whatsapp-float svg {
+  width: 32px;
+  height: 32px;
+  display: block;
 }
 
 /* Animação de entrada */
@@ -1164,7 +1274,8 @@ html[data-theme="light"] .barber-meta span {
 
 @media (prefers-reduced-motion: reduce) {
   .barber-ribbon,
-  .barber-pole-badge::before {
+  .barber-pole-badge::before,
+  .btn-pulse-red {
     animation: none;
   }
   .reveal {
@@ -1243,7 +1354,19 @@ html[data-theme="light"] .barber-meta span {
 
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 0.75rem;
+    gap: 0.65rem;
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .whatsapp-float svg {
+    width: 30px;
+    height: 30px;
   }
 
   .section {

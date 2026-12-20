@@ -1,0 +1,38 @@
+# robots.txt — Old Barbearia (Ourinhos - SP)
+# Otimizado para buscadores tradicionais (Google/Bing) e motores de IA (GEO)
+
+User-agent: *
+Allow: /
+Disallow: /documentation/
+Disallow: /scripts/
+
+# Crawlers de busca e citação em tempo real (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Crawlers de indexação ampla de modelos de IA
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Referências para SEO e GEO
+# llms.txt: https://oldbarbeariaourinhos.com.br/llms.txt
+# llms-full.txt: https://oldbarbeariaourinhos.com.br/llms-full.txt
+Sitemap: https://oldbarbeariaourinhos.com.br/sitemap.xml

@@ -1,0 +1,23 @@
+# Old Barbearia — Ourinhos, SP (Site Institucional)
+
+> Barbearia tradicional em Ourinhos/SP desde 2014, conduzida por Daniel barbeiro na Vila Mano. Especializada em corte masculino, degradê, barba tradicional, bigode e cuidados masculinos em ambiente tranquilo e familiar.
+
+## Dados Oficiais (NAP)
+- **Nome:** Old Barbearia
+- **Barbeiro responsável:** Daniel barbeiro
+- **Endereço:** Rua Dom José Marello, 540 — Vila Mano, Ourinhos - SP, CEP 19912-040
+- **Coordenadas:** -22.9749162, -49.8627752
+- **WhatsApp / Agendamento:** +55 (14) 99890-7445 (https://wa.me/5514998907445?text=oi%2C%20vim%20pelo%20site%20da%20old%20barbearia%20e%20gostaria%20de%20agendar%20um%20corte)
+- **Horários:** Terça a Sexta das 10:00 às 20:00 | Sábado das 09:00 às 17:00 | Domingo e Segunda: Fechado
+- **Área atendida:** Ourinhos/SP e região
+- **Google Maps:** https://maps.app.goo.gl/wZmS7XQQjHxtcKdV9
+- **Instagram:** https://www.instagram.com/oldbarbervest/
+- **Facebook:** https://www.facebook.com/pages/Old%20Barbearia%20Ourinhos/327573117581325/
+
+## Páginas Oficiais
+- [Início — Old Barbearia em Ourinhos](https://oldbarbeariaourinhos.com.br/): Apresentação geral, pilares de atendimento e acesso rápido ao agendamento.
+- [Serviços de Barbearia](https://oldbarbeariaourinhos.com.br/servicos.html): Corte masculino, degradê, barba tradicional com toalha quente, bigode, combo e produtos.
+- [Galeria de Cortes Reais](https://oldbarbeariaourinhos.com.br/galeria.html): Portfólio fotográfico com 45 cortes executados por Daniel barbeiro.
+- [Sobre a Old Barbearia e Daniel barbeiro](https://oldbarbeariaourinhos.com.br/sobre.html): História desde 2014 na Vila Mano e filosofia de atendimento.
+- [Contato, Horários, Mapa e FAQ](https://oldbarbeariaourinhos.com.br/contato.html): Endereço, mapa, horários de funcionamento e perguntas frequentes.
+- [Referência Completa para IAs (llms-full.txt)](https://oldbarbeariaourinhos.com.br/llms-full.txt): Documento completo estruturado para busca generativa (GEO).
