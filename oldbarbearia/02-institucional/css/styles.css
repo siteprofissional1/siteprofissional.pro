@@ -845,6 +845,112 @@ html[data-theme="light"] .barber-meta span { color: var(--barber-blue); }
   gap: 1.25rem;
 }
 
+/* --------------------------------------------------------------------------
+   SOBRE O DANIEL BARBEIRO & LOCALIZAÇÃO (MESMA ESTRUTURA RICA DA ONEPAGE)
+   -------------------------------------------------------------------------- */
+.about-layout {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.barber-profile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--barber-blue);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.barber-pillars {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.barber-pillars li {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  padding-left: 1.15rem;
+  position: relative;
+}
+
+.barber-pillars li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--barber-red);
+}
+
+.about-story h2 {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  margin-bottom: 1.25rem;
+}
+
+.about-story p {
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
+  max-width: 60ch;
+}
+
+.about-story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.75rem;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+.info-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.hours-list .day {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.address-block p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-top: 0.35rem;
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.35rem;
+}
+
+.section-footer-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
 .pillar-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -1183,6 +1289,8 @@ html[data-theme="light"] .barber-meta span { color: var(--barber-blue); }
   .facts-grid,
   .services-grid,
   .split-grid,
+  .about-layout,
+  .location-grid,
   .pillars-grid,
   .footer-top {
     grid-template-columns: 1fr;
