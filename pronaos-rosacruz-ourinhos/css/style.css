@@ -1,0 +1,1415 @@
+/* ==========================================================================
+   PRONAOS ROSACRUZ OURINHOS — AMORC
+   Folha de estilos principal (HTML5 + CSS3 puro, Mobile-First)
+   Paleta oficial inspirada na AMORC com fundo branco, azul real, ouro egípcio
+   e acento carmesim da Rosa-Cruz.
+   ========================================================================== */
+
+:root {
+  /* Paleta Institucional AMORC + Estética Egípcia em Fundo Claro */
+  --cor-fundo: #ffffff;
+  --cor-papiro: #faf8f3;
+  --cor-papiro-borda: #e7dfd0;
+  --cor-azul-gelo: #f4f7fb;
+  --cor-azul-amorc: #1e314f;
+  --cor-azul-profundo: #14243d;
+  --cor-azul-ceruleo: #0c6a94;
+  --cor-azul-link: #1d5fd1; /* Azul nítido e acessível para links e crédito do rodapé */
+  --cor-ouro: #c19a61;
+  --cor-ouro-escuro: #8f6b32;
+  --cor-ouro-suave: #f5eedf;
+  --cor-rosa: #a31621;
+  --cor-rosa-suave: #fdf2f3;
+
+  /* Texto e Neutros (Contraste >= 4.5:1 WCAG AA/AAA) */
+  --cor-texto: #1f2937;
+  --cor-texto-secundario: #4b5563;
+  --cor-texto-sobre-escuro: #f8fafc;
+  --cor-texto-suave-escuro: #d6e0ee;
+  --cor-borda: #e2e8f0;
+  --cor-sucesso: #166534;
+  --cor-sucesso-fundo: #ecfdf5;
+
+  /* Tipografia */
+  --fonte-titulo: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --fonte-corpo: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Espaçamento e Larguras */
+  --largura-max: 1120px;
+  --largura-leitura: 70ch;
+  --raio-sm: 6px;
+  --raio-md: 12px;
+  --raio-lg: 16px;
+
+  /* Sombras suaves e naturais */
+  --sombra-sm: 0 2px 8px rgba(20, 36, 61, 0.06);
+  --sombra-md: 0 10px 28px rgba(20, 36, 61, 0.09);
+
+  /* Transições */
+  --transicao: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   Reset e Base
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte-corpo);
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--cor-ouro-suave);
+  color: var(--cor-azul-profundo);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--cor-azul-ceruleo);
+  text-underline-offset: 0.2em;
+  transition: color var(--transicao), background-color var(--transicao), border-color var(--transicao), transform var(--transicao);
+}
+
+a:hover {
+  color: var(--cor-azul-profundo);
+}
+
+/* Foco visível de alto contraste para navegação por teclado */
+:focus-visible {
+  outline: 3px solid var(--cor-ouro-escuro);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Link de pular para o conteúdo principal (acessibilidade) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background: var(--cor-azul-profundo);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* Utilitários */
+.container {
+  width: 100%;
+  max-width: var(--largura-max);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Tipografia
+   ========================================================================== */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-azul-profundo);
+  line-height: 1.22;
+  margin-top: 0;
+  text-wrap: balance;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 1.1rem;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+  margin-bottom: 0.85rem;
+}
+
+h3 {
+  font-size: clamp(1.1rem, 1.8vw, 1.32rem);
+  margin-bottom: 0.6rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  max-width: var(--largura-leitura);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.lead {
+  font-size: 1.08rem;
+  color: var(--cor-texto-secundario);
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   Ornamento Arquitetônico Egípcio (Sutil, limpo e em SVG/CSS)
+   ========================================================================== */
+.friso-egipcio {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--cor-azul-profundo) 0%,
+    var(--cor-azul-ceruleo) 22%,
+    var(--cor-ouro) 50%,
+    var(--cor-azul-ceruleo) 78%,
+    var(--cor-azul-profundo) 100%
+  );
+}
+
+.divisor-egipcio {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.15rem;
+  color: var(--cor-ouro-escuro);
+}
+
+.divisor-egipcio::before,
+.divisor-egipcio::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  max-width: 72px;
+  background: linear-gradient(90deg, transparent, var(--cor-ouro), transparent);
+}
+
+.divisor-egipcio--esquerda::before {
+  display: none;
+}
+
+.divisor-egipcio--esquerda::after {
+  max-width: 110px;
+  background: linear-gradient(90deg, var(--cor-ouro), transparent);
+}
+
+.divisor-egipcio svg {
+  width: 44px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Botões e CTAs
+   ========================================================================== */
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 46px;
+  padding: 0.72rem 1.35rem;
+  border-radius: var(--raio-sm);
+  font-family: var(--fonte-corpo);
+  font-size: 0.96rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: background-color var(--transicao), color var(--transicao), border-color var(--transicao), box-shadow var(--transicao), transform var(--transicao);
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.btn-primario {
+  background-color: var(--cor-azul-amorc);
+  color: #ffffff;
+  border-color: var(--cor-azul-amorc);
+}
+
+.btn-primario:hover {
+  background-color: var(--cor-azul-profundo);
+  border-color: var(--cor-azul-profundo);
+  color: #ffffff;
+  box-shadow: var(--sombra-sm);
+}
+
+.btn-secundario {
+  background-color: #ffffff;
+  color: var(--cor-azul-profundo);
+  border-color: var(--cor-ouro);
+}
+
+.btn-secundario:hover {
+  background-color: var(--cor-ouro-suave);
+  border-color: var(--cor-ouro-escuro);
+  color: var(--cor-azul-profundo);
+}
+
+.btn-ouro {
+  background-color: var(--cor-ouro);
+  color: var(--cor-azul-profundo);
+  border-color: var(--cor-ouro);
+}
+
+.btn-ouro:hover {
+  background-color: #b2894e;
+  border-color: #b2894e;
+  color: var(--cor-azul-profundo);
+}
+
+.btn-claro {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn-claro:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-whatsapp {
+  background-color: #166534;
+  color: #ffffff;
+  border-color: #166534;
+}
+
+.btn-whatsapp:hover {
+  background-color: #14532d;
+  border-color: #14532d;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Cabeçalho e Navegação
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cor-papiro-borda);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 74px;
+  padding-block: 0.5rem;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--cor-azul-profundo);
+  min-width: 0;
+}
+
+.marca img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  border: 1px solid var(--cor-papiro-borda);
+  background: #ffffff;
+}
+
+.marca-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.marca-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--cor-azul-profundo);
+  white-space: nowrap;
+}
+
+.marca-sub {
+  font-size: 0.76rem;
+  color: var(--cor-texto-secundario);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: var(--raio-sm);
+  border: 1px solid var(--cor-borda);
+  background: #ffffff;
+  color: var(--cor-azul-profundo);
+  cursor: pointer;
+}
+
+.nav-toggle svg {
+  width: 22px;
+  height: 22px;
+}
+
+.site-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-bottom: 1px solid var(--cor-papiro-borda);
+  padding: 1rem 1.25rem 1.25rem;
+  box-shadow: var(--sombra-md);
+}
+
+.site-nav.aberto {
+  display: block;
+}
+
+.nav-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.nav-lista a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  color: var(--cor-texto);
+  text-decoration: none;
+  font-size: 0.96rem;
+  font-weight: 500;
+  border-radius: var(--raio-sm);
+}
+
+.nav-lista a:hover,
+.nav-lista a[aria-current="page"] {
+  background-color: var(--cor-papiro);
+  color: var(--cor-azul-profundo);
+}
+
+.nav-lista .nav-cta {
+  margin-top: 0.4rem;
+  background-color: var(--cor-azul-amorc);
+  color: #ffffff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.nav-lista .nav-cta:hover {
+  background-color: var(--cor-azul-profundo);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Seções e Ritmo Visual
+   ========================================================================== */
+.secao {
+  padding-block: 3.75rem;
+}
+
+.secao--papiro {
+  background-color: var(--cor-papiro);
+  border-top: 1px solid var(--cor-papiro-borda);
+  border-bottom: 1px solid var(--cor-papiro-borda);
+}
+
+.secao--azul-gelo {
+  background-color: var(--cor-azul-gelo);
+  border-top: 1px solid var(--cor-borda);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.secao--escura {
+  background-color: var(--cor-azul-amorc);
+  color: var(--cor-texto-sobre-escuro);
+}
+
+.secao--escura h2,
+.secao--escura h3 {
+  color: #ffffff;
+}
+
+.secao--escura p {
+  color: var(--cor-texto-suave-escuro);
+}
+
+.secao-cabecalho {
+  max-width: 720px;
+  margin-bottom: 2.25rem;
+}
+
+/* ==========================================================================
+   Hero (Página Principal e Página Lei de AMRA)
+   ========================================================================== */
+.hero {
+  background-color: var(--cor-fundo);
+  padding-block: 3rem 3.5rem;
+  border-bottom: 1px solid var(--cor-papiro-borda);
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+.hero-subtitulo-institucional {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--cor-ouro-escuro);
+  margin-bottom: 0.65rem;
+}
+
+.hero-horarios {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--cor-papiro-borda);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  font-size: 0.92rem;
+  color: var(--cor-texto-secundario);
+}
+
+.hero-horarios strong {
+  color: var(--cor-azul-profundo);
+}
+
+/* Composição visual limpa com os emblemas oficiais */
+.hero-emblemas {
+  background-color: var(--cor-papiro);
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-lg);
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.emblemas-par {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.emblema-pronaos {
+  width: 172px;
+  height: 172px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 6px;
+  border: 1.5px solid var(--cor-ouro);
+  box-shadow: var(--sombra-sm);
+}
+
+.emblema-amorc-branco {
+  width: 108px;
+  height: 162px;
+  object-fit: contain;
+}
+
+.hero-emblemas-legenda {
+  font-size: 0.88rem;
+  color: var(--cor-texto-secundario);
+  max-width: 38ch;
+  margin: 0;
+}
+
+.hero-emblemas-legenda strong {
+  color: var(--cor-azul-profundo);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+/* ==========================================================================
+   Faixa de Dados Verificados (NAP / Filiação)
+   ========================================================================== */
+.fatos-faixa {
+  background-color: var(--cor-papiro);
+  border-bottom: 1px solid var(--cor-papiro-borda);
+  padding-block: 1.25rem;
+}
+
+.fatos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.fatos-lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--cor-texto);
+}
+
+.fatos-lista svg {
+  width: 18px;
+  height: 18px;
+  color: var(--cor-ouro-escuro);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   Sobre a AMORC + Os 3 Pilares
+   ========================================================================== */
+.sobre-grid {
+  display: grid;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.amorc-quadro {
+  background-color: var(--cor-azul-profundo);
+  color: #ffffff;
+  border-radius: var(--raio-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  border: 1px solid rgba(193, 154, 97, 0.35);
+}
+
+.amorc-quadro img {
+  width: 168px;
+  height: auto;
+  border-radius: var(--raio-sm);
+}
+
+.amorc-quadro p {
+  font-size: 0.92rem;
+  color: var(--cor-texto-suave-escuro);
+  max-width: 34ch;
+}
+
+.pilares-lista {
+  margin-top: 2rem;
+  border-top: 1px solid var(--cor-papiro-borda);
+}
+
+.pilar-item {
+  padding-block: 1.35rem;
+  border-bottom: 1px solid var(--cor-papiro-borda);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.pilar-item h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.25rem;
+  color: var(--cor-azul-profundo);
+}
+
+.pilar-item h3 svg {
+  width: 20px;
+  height: 20px;
+  color: var(--cor-ouro-escuro);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   O que Aprendemos & Afiliação à AMORC
+   ========================================================================== */
+.estudos-grid {
+  display: grid;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.temas-lista {
+  list-style: none;
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.temas-lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.75rem 0.95rem;
+  background-color: #ffffff;
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-sm);
+  font-weight: 500;
+  color: var(--cor-azul-profundo);
+}
+
+.temas-lista svg {
+  width: 18px;
+  height: 18px;
+  color: var(--cor-rosa);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.valores-bloco {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-lg);
+  padding: 1.75rem;
+  box-shadow: var(--sombra-sm);
+}
+
+.valores-lista {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.valores-lista li {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.valores-lista li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.valores-lista strong {
+  display: block;
+  color: var(--cor-azul-profundo);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.valores-lista span {
+  font-size: 0.93rem;
+  color: var(--cor-texto-secundario);
+}
+
+.citacao-editorial {
+  margin: 2rem 0 0;
+  padding: 1.25rem 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid var(--cor-ouro);
+  border-radius: var(--raio-md);
+  font-style: italic;
+  color: var(--cor-azul-profundo);
+}
+
+.citacao-editorial footer {
+  margin-top: 0.55rem;
+  font-style: normal;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--cor-ouro-escuro);
+}
+
+/* ==========================================================================
+   Livreto O Domínio da Vida (Destaque Split com Capa Oficial)
+   ========================================================================== */
+.livreto-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.livreto-capa-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.livreto-capa {
+  width: 100%;
+  max-width: 290px;
+  border-radius: var(--raio-md);
+  border: 1px solid var(--cor-papiro-borda);
+  box-shadow: var(--sombra-md);
+}
+
+.livreto-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  margin: 1.15rem 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--cor-texto-secundario);
+}
+
+.livreto-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.livreto-meta svg {
+  width: 16px;
+  height: 16px;
+  color: var(--cor-ouro-escuro);
+}
+
+/* ==========================================================================
+   Agenda Presencial (Convocação e Meditação Aberta)
+   ========================================================================== */
+.agenda-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.agenda-bloco {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  box-shadow: var(--sombra-sm);
+}
+
+.agenda-bloco--aberto {
+  background-color: var(--cor-papiro);
+  border-color: var(--cor-ouro);
+}
+
+.agenda-rotulo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.agenda-rotulo--membros {
+  background-color: var(--cor-azul-gelo);
+  color: var(--cor-azul-profundo);
+  border: 1px solid #cbd5e1;
+}
+
+.agenda-rotulo--publico {
+  background-color: var(--cor-ouro-suave);
+  color: #6b4e1f;
+  border: 1px solid var(--cor-ouro);
+}
+
+.agenda-horario {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--cor-azul-profundo);
+  margin: 0;
+}
+
+.agenda-nota {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--cor-azul-gelo);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-md);
+  font-size: 0.93rem;
+  color: var(--cor-texto);
+}
+
+/* ==========================================================================
+   Cobertura Regional (SEO Local Ourinhos e Região)
+   ========================================================================== */
+.cidades-lista {
+  list-style: none;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.cidades-lista li {
+  padding: 0.45rem 0.85rem;
+  background-color: #ffffff;
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--cor-azul-profundo);
+}
+
+.cidades-lista li.cidade-sede {
+  background-color: var(--cor-azul-amorc);
+  border-color: var(--cor-azul-amorc);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Oficiais Atuais
+   ========================================================================== */
+.oficiais-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.oficial-item {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-md);
+  padding: 1.35rem 1.5rem;
+}
+
+.oficial-cargo {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--cor-ouro-escuro);
+  margin-bottom: 0.25rem;
+}
+
+.oficial-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--cor-azul-profundo);
+  margin: 0 0 0.35rem;
+}
+
+.oficial-desc {
+  font-size: 0.92rem;
+  color: var(--cor-texto-secundario);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Destaque Lei de AMRA (Banner Institucional Escuro)
+   ========================================================================== */
+.amra-banner {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.amra-banner-destaque {
+  background-color: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(193, 154, 97, 0.45);
+  border-radius: var(--raio-lg);
+  padding: 1.6rem;
+}
+
+.amra-banner-destaque p {
+  font-size: 0.94rem;
+  color: var(--cor-texto-suave-escuro);
+}
+
+.amra-chave-mini {
+  margin-top: 0.9rem;
+  padding: 0.75rem 1rem;
+  background-color: rgba(11, 22, 39, 0.55);
+  border: 1px solid rgba(193, 154, 97, 0.4);
+  border-radius: var(--raio-sm);
+  font-size: 0.95rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Página Dedicada — Lei de AMRA (Card Pix e Fontes)
+   ========================================================================== */
+.breadcrumb {
+  padding-block: 0.9rem;
+  background-color: var(--cor-papiro);
+  border-bottom: 1px solid var(--cor-papiro-borda);
+  font-size: 0.88rem;
+}
+
+.breadcrumb ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breadcrumb li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+  color: var(--cor-ouro-escuro);
+}
+
+.pix-card {
+  background-color: #ffffff;
+  border: 1.5px solid var(--cor-ouro);
+  border-radius: var(--raio-lg);
+  padding: 1.85rem;
+  box-shadow: var(--sombra-md);
+}
+
+.pix-chave-caixa {
+  margin: 1.15rem 0;
+  padding: 1rem 1.15rem;
+  background-color: var(--cor-papiro);
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pix-chave-rotulo {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cor-ouro-escuro);
+}
+
+.pix-chave-valor {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  font-weight: 700;
+  color: var(--cor-azul-profundo);
+  letter-spacing: 0.02em;
+  word-break: break-all;
+}
+
+.pix-feedback {
+  margin-top: 0.85rem;
+  min-height: 1.5rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--cor-sucesso);
+}
+
+.pix-passos {
+  margin: 1.5rem 0 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.94rem;
+  color: var(--cor-texto-secundario);
+}
+
+.pix-passos strong {
+  color: var(--cor-azul-profundo);
+}
+
+.fontes-lista {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.fontes-lista li {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-md);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.fontes-lista a {
+  font-weight: 600;
+  color: var(--cor-azul-profundo);
+  word-break: break-word;
+}
+
+.fontes-lista span {
+  font-size: 0.88rem;
+  color: var(--cor-texto-secundario);
+}
+
+/* ==========================================================================
+   FAQ (Acordeão Nativo Acessível)
+   ========================================================================== */
+.faq-lista {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 820px;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-md);
+  overflow: hidden;
+}
+
+.faq-item[open] {
+  border-color: var(--cor-ouro);
+}
+
+.faq-item summary {
+  padding: 1.1rem 1.25rem;
+  font-weight: 600;
+  color: var(--cor-azul-profundo);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--cor-ouro-escuro);
+  flex-shrink: 0;
+  transition: transform var(--transicao);
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-resposta {
+  padding: 0 1.25rem 1.2rem;
+  color: var(--cor-texto-secundario);
+  font-size: 0.96rem;
+}
+
+/* ==========================================================================
+   Localização, Mapa e Contatos
+   ========================================================================== */
+.contato-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.contato-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.contato-lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.contato-lista svg {
+  width: 20px;
+  height: 20px;
+  color: var(--cor-ouro-escuro);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.contato-lista strong {
+  display: block;
+  color: var(--cor-azul-profundo);
+  font-size: 0.92rem;
+}
+
+.redes-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+
+.mapa-moldura {
+  border-radius: var(--raio-lg);
+  overflow: hidden;
+  border: 1px solid var(--cor-papiro-borda);
+  box-shadow: var(--sombra-sm);
+  background-color: var(--cor-papiro);
+}
+
+.mapa-moldura iframe {
+  width: 100%;
+  height: 340px;
+  border: 0;
+  display: block;
+}
+
+.mapa-legenda {
+  padding: 0.95rem 1.15rem;
+  font-size: 0.88rem;
+  color: var(--cor-texto-secundario);
+  background-color: #ffffff;
+  border-top: 1px solid var(--cor-papiro-borda);
+}
+
+/* ==========================================================================
+   Rodapé Institucional e Crédito Obrigatório
+   ========================================================================== */
+.site-footer {
+  background-color: var(--cor-azul-profundo);
+  color: var(--cor-texto-suave-escuro);
+  padding-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-marca {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-marca img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 2px;
+}
+
+.footer-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 0.75rem;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+}
+
+.footer-links a {
+  color: var(--cor-texto-suave-escuro);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-base {
+  padding-block: 1.35rem 1.65rem;
+  text-align: center;
+  font-size: 0.86rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+/* Última linha obrigatória do rodapé com link azul de alta legibilidade */
+.credito-desenvolvedor {
+  margin: 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.credito-desenvolvedor a {
+  color: #60a5fa; /* Azul vibrante e acessível (contraste > 6.5:1 sobre #14243d) */
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+.credito-desenvolvedor a:hover {
+  color: #93c5fd;
+}
+
+/* ==========================================================================
+   Responsividade (Mobile-First -> Tablet -> Desktop)
+   ========================================================================== */
+@media (min-width: 720px) {
+  .fatos-lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .agenda-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .oficiais-lista {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .livreto-grid {
+    grid-template-columns: 300px 1fr;
+    gap: 2.75rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 960px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    display: block;
+    position: static;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .nav-lista {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.15rem;
+    flex-wrap: nowrap;
+  }
+
+  .nav-lista a {
+    padding: 0.48rem 0.62rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .nav-lista .nav-cta {
+    margin-top: 0;
+    margin-left: 0.45rem;
+    padding: 0.52rem 0.95rem;
+  }
+
+  .hero {
+    padding-block: 4rem 4.25rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 3rem;
+  }
+
+  .fatos-lista {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .sobre-grid {
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 3rem;
+  }
+
+  .estudos-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.75rem;
+  }
+
+  .amra-banner {
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 2.75rem;
+  }
+
+  .contato-grid {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 2.75rem;
+  }
+}
+
+/* ==========================================================================
+   Preferência de Movimento Reduzido (Acessibilidade)
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
