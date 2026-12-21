@@ -25,7 +25,7 @@ Site institucional oficial do **Pronaos Rosacruz Ourinhos — AMORC (SP507)**, O
   - Guia de estudos e afiliação (baseado em `amorc.org.br/afiliacao/`) + destaque com capa oficial em WebP para download gratuito do livreto **O Domínio da Vida (4ª Edição 2026)**.
   - Agenda presencial clara: **Convocação Ritualística** (terças-feiras às 20h, exclusiva para membros afiliados) e **Meditação Aberta ao Público** (última quarta-feira do mês às 20h, aberta a membros e não membros).
   - Abrangência regional (Ourinhos, Ipaussu, Assis, Santa Cruz do Rio Pardo, Chavantes, Canitar, Salto Grande, Ribeirão do Sul, Jacarezinho, Cambará, Santo Antônio da Platina e entorno).
-  - Oficiais atuais (Mestre Soror Maria Elisa, Arquivista Renata e Guardiã Maria Elena), FAQ estruturado, endereço atualizado no Jardim Matilde, Google Maps e link para a ficha oficial `SP507`.
+  - Oficiais atuais (Mestre Maria Elisa, Arquivista Renata e Guardiã Maria Elena), FAQ estruturado, botão flutuante do WhatsApp, endereço atualizado no Jardim Matilde, Google Maps e link para a ficha oficial `SP507`.
 - **Página Dedicada da Lei de AMRA (`lei-de-amra/index.html`):**
   - Explicação completa da tradição da Lei de AMRA (Egito Antigo, *Liber 888*, caráter opcional e espontâneo).
   - **Botão de cópia rápida da Chave Pix CNPJ** (`03813008000165` / `03.813.008/0001-65`) com feedback visual, região acessível `aria-live` e instruções em 3 passos.

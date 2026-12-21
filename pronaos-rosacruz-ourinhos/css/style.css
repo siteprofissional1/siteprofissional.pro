@@ -192,7 +192,7 @@ p:last-child {
 }
 
 /* ==========================================================================
-   Ornamento Arquitetônico Egípcio (Sutil, limpo e em SVG/CSS)
+   Friso Cromático Superior na Paleta AMORC
    ========================================================================== */
 .friso-egipcio {
   height: 6px;
@@ -205,38 +205,6 @@ p:last-child {
     var(--cor-azul-ceruleo) 78%,
     var(--cor-azul-profundo) 100%
   );
-}
-
-.divisor-egipcio {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  margin-bottom: 1.15rem;
-  color: var(--cor-ouro-escuro);
-}
-
-.divisor-egipcio::before,
-.divisor-egipcio::after {
-  content: '';
-  height: 1px;
-  flex: 1;
-  max-width: 72px;
-  background: linear-gradient(90deg, transparent, var(--cor-ouro), transparent);
-}
-
-.divisor-egipcio--esquerda::before {
-  display: none;
-}
-
-.divisor-egipcio--esquerda::after {
-  max-width: 110px;
-  background: linear-gradient(90deg, var(--cor-ouro), transparent);
-}
-
-.divisor-egipcio svg {
-  width: 44px;
-  height: 18px;
-  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -505,6 +473,55 @@ p:last-child {
   margin-bottom: 2.25rem;
 }
 
+.secao-cabecalho--centro {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.secao-cabecalho--centro p {
+  margin-inline: auto;
+}
+
+/* Lema institucional da AMORC */
+.lema-amorc {
+  margin: 1.35rem 0 1.5rem;
+  padding: 1.1rem 1.35rem;
+  background-color: var(--cor-papiro);
+  border: 1px solid var(--cor-ouro);
+  border-radius: var(--raio-md);
+  color: var(--cor-azul-profundo);
+  font-style: italic;
+}
+
+.lema-amorc footer {
+  margin-top: 0.35rem;
+  font-style: normal;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--cor-ouro-escuro);
+}
+
+.amorc-destaques {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.amorc-destaques li {
+  background-color: var(--cor-azul-gelo);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-sm);
+  padding: 0.8rem 1rem;
+  font-size: 0.93rem;
+  color: var(--cor-texto);
+}
+
+.amorc-destaques strong {
+  color: var(--cor-azul-profundo);
+}
+
 /* ==========================================================================
    Hero (Página Principal e Página Lei de AMRA)
    ========================================================================== */
@@ -688,7 +705,7 @@ p:last-child {
 }
 
 /* ==========================================================================
-   O que Aprendemos & Afiliação à AMORC
+   O que Aprendemos & Afiliação à AMORC (Fluxo Centralizado e Harmônico)
    ========================================================================== */
 .estudos-grid {
   display: grid;
@@ -696,19 +713,36 @@ p:last-child {
   align-items: start;
 }
 
+.estudos-centralizado {
+  max-width: 860px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.estudos-bloco-centro {
+  text-align: center;
+}
+
+.estudos-bloco-centro p {
+  margin-inline: auto;
+}
+
 .temas-lista {
   list-style: none;
-  margin: 1.25rem 0 1.5rem;
+  margin: 1.35rem auto 1.5rem;
   padding: 0;
   display: grid;
-  gap: 0.7rem;
+  gap: 0.75rem;
+  text-align: left;
 }
 
 .temas-lista li {
   display: flex;
   align-items: flex-start;
   gap: 0.65rem;
-  padding: 0.75rem 0.95rem;
+  padding: 0.85rem 1rem;
   background-color: #ffffff;
   border: 1px solid var(--cor-papiro-borda);
   border-radius: var(--raio-sm);
@@ -728,33 +762,39 @@ p:last-child {
   background-color: #ffffff;
   border: 1px solid var(--cor-papiro-borda);
   border-radius: var(--raio-lg);
-  padding: 1.75rem;
+  padding: 2rem 1.75rem;
   box-shadow: var(--sombra-sm);
+}
+
+.valores-bloco--centro {
+  text-align: center;
+}
+
+.valores-bloco--centro > p {
+  margin-inline: auto;
 }
 
 .valores-lista {
   list-style: none;
-  margin: 1.25rem 0 0;
+  margin: 1.35rem 0 0;
   padding: 0;
   display: grid;
   gap: 1.1rem;
+  text-align: left;
 }
 
 .valores-lista li {
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--cor-borda);
-}
-
-.valores-lista li:last-child {
-  padding-bottom: 0;
-  border-bottom: 0;
+  padding: 1rem 1.1rem;
+  background-color: var(--cor-papiro);
+  border: 1px solid var(--cor-papiro-borda);
+  border-radius: var(--raio-sm);
 }
 
 .valores-lista strong {
   display: block;
   color: var(--cor-azul-profundo);
   font-size: 1rem;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.25rem;
 }
 
 .valores-lista span {
@@ -762,14 +802,20 @@ p:last-child {
   color: var(--cor-texto-secundario);
 }
 
+.acoes--centro {
+  justify-content: center;
+}
+
 .citacao-editorial {
-  margin: 2rem 0 0;
-  padding: 1.25rem 1.5rem;
+  margin: 1.5rem auto 0;
+  max-width: 720px;
+  padding: 1.35rem 1.6rem;
   background-color: #ffffff;
   border: 1px solid var(--cor-ouro);
   border-radius: var(--raio-md);
   font-style: italic;
   color: var(--cor-azul-profundo);
+  text-align: center;
 }
 
 .citacao-editorial footer {
@@ -1277,12 +1323,53 @@ p:last-child {
 }
 
 .footer-base {
-  padding-block: 1.35rem 1.65rem;
+  padding-block: 1.45rem 2.25rem;
   text-align: center;
   font-size: 0.86rem;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   gap: 0.55rem;
+}
+
+.footer-base p {
+  max-width: none;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Botão Flutuante Oficial de WhatsApp (Canto Inferior Direito) */
+.whatsapp-flutuante {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 95;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(22, 101, 52, 0.32);
+  border: 2px solid #ffffff;
+  transition: transform var(--transicao), background-color var(--transicao), box-shadow var(--transicao);
+}
+
+.whatsapp-flutuante:hover {
+  background-color: #1eb856;
+  color: #ffffff;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 24px rgba(22, 101, 52, 0.4);
+}
+
+.whatsapp-flutuante svg {
+  width: 30px;
+  height: 30px;
+  display: block;
 }
 
 /* Última linha obrigatória do rodapé com link azul de alta legibilidade */
@@ -1323,6 +1410,14 @@ p:last-child {
   .livreto-grid {
     grid-template-columns: 300px 1fr;
     gap: 2.75rem;
+  }
+
+  .temas-lista--grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .valores-lista--grade {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .footer-grid {
